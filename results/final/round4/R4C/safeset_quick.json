@@ -1,0 +1,17 @@
+{
+ "alpha_term": 0.01,
+ "tau": 1.000001,
+ "n_train": 100,
+ "n_cal": 100,
+ "n_test": 100,
+ "returnable_rate": {
+  "train": 0.7799999713897705,
+  "cal": 1.0,
+  "test": 0.8500000238418579
+ },
+ "n_cal_nonreturnable": 0,
+ "false_safe_test": 0.0,
+ "true_safe_test": 0.0,
+ "accepted_test": 0.0,
+ "final_loss": 0.0008880929090082645
+}

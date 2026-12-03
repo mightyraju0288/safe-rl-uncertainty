@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering\small
+\caption{E3: longer horizons on held-out layouts (3 seeds). Models without ``w30'' were trained with 15-step windows; ``w30'' models with 30-step windows. $\rho$: Spearman correlation with the real total margin error at the last step. Coverage targets $1-\delta/H$.}
+\label{tab:E3}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llccccccc}
+\toprule
+$H$ & model & dyn.\ part at $k{=}H$ & margin part at $k{=}H$ & first $k$: dyn $>$ margin & $\rho(\sigma_c)$ at $k{=}H$ & $\rho(\sigma_{\mathrm{dyn}})$ at $k{=}H$ & min per-step cov. & width \\
+\midrule
+15 & D\_aux & 0.070 & 0.135 & never & $0.563 \pm 0.021$ & \textit{not yet run} & $0.9949 \pm 0.0044$ & $0.704 \pm 0.065$ \\
+15 & PE\_aux & 0.083 & 0.135 & never & $0.514 \pm 0.024$ & $0.380 \pm 0.040$ & $0.9958 \pm 0.0032$ & $0.703 \pm 0.048$ \\
+15 & D\_aux\_w30 & 0.071 & 0.135 & never & $0.583 \pm 0.026$ & \textit{not yet run} & $0.9953 \pm 0.0036$ & $0.717 \pm 0.068$ \\
+15 & PE\_aux\_w30 & 0.083 & 0.135 & never & $0.563 \pm 0.009$ & $0.433 \pm 0.021$ & $0.9953 \pm 0.0032$ & $0.720 \pm 0.058$ \\
+30 & D\_aux & 0.102 & 0.134 & never & $0.516 \pm 0.024$ & \textit{not yet run} & $0.9957 \pm 0.0040$ & $0.767 \pm 0.058$ \\
+30 & PE\_aux & 0.123 & 0.134 & never & $0.449 \pm 0.006$ & $0.322 \pm 0.067$ & $0.9970 \pm 0.0032$ & $0.774 \pm 0.036$ \\
+30 & D\_aux\_w30 & 0.093 & 0.134 & never & $0.552 \pm 0.037$ & \textit{not yet run} & $0.9957 \pm 0.0034$ & $0.791 \pm 0.082$ \\
+30 & PE\_aux\_w30 & 0.116 & 0.134 & never & $0.528 \pm 0.011$ & $0.420 \pm 0.012$ & $0.9970 \pm 0.0025$ & $0.801 \pm 0.053$ \\
+50 & D\_aux & 0.135 & 0.134 & 50 & $0.486 \pm 0.042$ & \textit{not yet run} & $0.9955 \pm 0.0037$ & $0.847 \pm 0.045$ \\
+50 & PE\_aux & 0.172 & 0.134 & 35 & $0.364 \pm 0.055$ & $0.278 \pm 0.066$ & $0.9965 \pm 0.0024$ & $0.836 \pm 0.043$ \\
+50 & D\_aux\_w30 & 0.117 & 0.134 & never & $0.541 \pm 0.028$ & \textit{not yet run} & $0.9943 \pm 0.0040$ & $0.873 \pm 0.108$ \\
+50 & PE\_aux\_w30 & 0.154 & 0.134 & 40 & $0.485 \pm 0.012$ & $0.409 \pm 0.022$ & $0.9974 \pm 0.0023$ & $0.897 \pm 0.061$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

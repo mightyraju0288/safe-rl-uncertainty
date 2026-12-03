@@ -1,0 +1,18 @@
+{
+ "alpha_term": 0.01,
+ "tau": 84.61873626708984,
+ "n_train": 18000,
+ "n_cal": 6000,
+ "n_test": 6000,
+ "returnable_rate": {
+  "train": 0.9530555605888367,
+  "cal": 0.965666651725769,
+  "test": 0.965833306312561
+ },
+ "n_cal_nonreturnable": 206,
+ "false_safe_test": 0.15121951219512195,
+ "true_safe_test": 0.013805004314063849,
+ "accepted_test": 0.0185,
+ "tau_space": "logit",
+ "classifier": "artifacts/final/round4/R4C/safeset.pt (no retraining)"
+}

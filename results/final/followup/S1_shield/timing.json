@@ -1,0 +1,25 @@
+{
+ "config": {
+  "agent": "checkpoints/mb_kappa0_seed0.pt",
+  "cond": "C1",
+  "safety_seed": 0,
+  "safety_dyn": "D_aux",
+  "episodes": 10,
+  "reset_seed": 1000,
+  "H": 15,
+  "delta": 0.1,
+  "stride": 2,
+  "device": "cpu",
+  "timing": true,
+  "quick": false,
+  "force": false
+ },
+ "seed": 0,
+ "device": "cpu+cuda",
+ "git_commit": "4800a4f",
+ "time": "2026-11-20 20:09:46",
+ "torch": "2.6.0+cu124",
+ "cpu": 0.03341700792312622,
+ "cuda": 0.04049264669418335,
+ "chosen": "cpu"
+}

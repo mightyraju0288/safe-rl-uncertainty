@@ -1,0 +1,4 @@
+[C s0 PE_aux] noise 0%: traj coverage plain 0.994 normalised 0.989
+[C s0 PE_aux] noise 10%: traj coverage plain 0.990 normalised 0.984
+[C s0 PE_aux] noise 20%: traj coverage plain 0.988 normalised 0.975
+[C s0 PE_aux] test traj coverage plain 0.987 (width 0.735) | normalised 0.978 (width 0.688) | margin-only 0.980 | target 0.90 -> results\final\round4\regression\after_phase3\partC_PE_aux_seed0.json

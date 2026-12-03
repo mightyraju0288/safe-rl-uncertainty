@@ -1,0 +1,20 @@
+# Tested on Python 3.12 (current Google Colab), CPU, October 2026.
+torch>=2.0
+numpy>=1.23
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+
+# Safety-Gymnasium: do NOT `pip install safety-gymnasium` on Python >= 3.11.
+# Its pins (pygame==2.1.0, mujoco==2.3.3) have no Python-3.12 wheels and it fails to import
+# (dataclass mutable-default error). Use the setup steps in README.md section 3 instead:
+#   gymnasium==0.28.1 (no-deps) + gymnasium-robotics==1.2.2 (no-deps) + mujoco>=3.1,<3.2
+#   + patched GitHub source via scripts/patch_safety_gymnasium.py
+cloudpickle
+farama-notifications
+jax-jumpy
+xmltodict
+pyyaml
+imageio
+mujoco>=3.1,<3.2

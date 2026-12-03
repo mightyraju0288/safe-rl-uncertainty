@@ -1,0 +1,52 @@
+{
+ "config": {
+  "agent": "checkpoints/mb_kappa0_seed0.pt",
+  "cond": "C4",
+  "safety_seed": 0,
+  "safety_dyn": "D_aux",
+  "episodes": 1,
+  "reset_seed": 1000,
+  "H": 15,
+  "delta": 0.1,
+  "stride": 20,
+  "device": "cpu",
+  "timing": false,
+  "quick": true,
+  "force": false
+ },
+ "seed": 0,
+ "device": "cpu",
+ "git_commit": "4800a4f",
+ "time": "2026-11-20 20:15:44",
+ "torch": "2.6.0+cu124",
+ "agent": "mb_kappa0_seed0",
+ "condition": "C4",
+ "condition_def": "('head', 'zero')",
+ "episodes": [
+  {
+   "episode": 0,
+   "reset_seed": 1000,
+   "ret": 0.3185704210242222,
+   "cost": 54.0,
+   "steps": 1000,
+   "interventions": 0,
+   "no_safe_candidate": 0,
+   "contacts_intervention": 0.0,
+   "contacts_actor": 54.0,
+   "sec_per_step": 0.028598917007446288
+  }
+ ],
+ "summary": {
+  "mean_cost": 54.0,
+  "std_cost": 0.0,
+  "mean_return": 0.3185704210242222,
+  "std_return": 0.0,
+  "intervention_rate": 0.0,
+  "no_safe_rate": 0.0,
+  "contact_rate_intervention": 0.0,
+  "contact_rate_actor": 0.054,
+  "contacts_intervention": 0.0,
+  "contacts_actor": 54.0,
+  "sec_per_step": 0.028598917007446288
+ }
+}

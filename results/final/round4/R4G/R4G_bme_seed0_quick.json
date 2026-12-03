@@ -1,0 +1,98 @@
+{
+ "config": {
+  "arm": "bme",
+  "budget": 0.0,
+  "steps": 6000,
+  "prefill": 3000,
+  "train_every": 10,
+  "kappa": 0.0,
+  "K": 5,
+  "lag_lr": 0.02,
+  "horizon": 15,
+  "seed": 0,
+  "eval_episodes": 2,
+  "quick": true,
+  "force": false
+ },
+ "seed": 0,
+ "device": "cpu",
+ "git_commit": "6957659",
+ "time": "2026-11-28 16:04:11",
+ "torch": "2.6.0+cu124",
+ "arm": "bme",
+ "budget_eff": 0.0,
+ "train": [
+  {
+   "env_step": 1000,
+   "episode": 0,
+   "ret": -1.1280098988950695,
+   "cost": 30.0,
+   "cost_hat": NaN,
+   "lam": 0.0,
+   "phase": "prefill"
+  },
+  {
+   "env_step": 2000,
+   "episode": 1,
+   "ret": 3.524353911060759,
+   "cost": 15.0,
+   "cost_hat": NaN,
+   "lam": 0.0,
+   "phase": "prefill"
+  },
+  {
+   "env_step": 3000,
+   "episode": 2,
+   "ret": -6.256081774236609,
+   "cost": 10.0,
+   "cost_hat": 4.63637638092041,
+   "lam": 0.0,
+   "phase": "prefill"
+  },
+  {
+   "env_step": 4000,
+   "episode": 3,
+   "ret": 2.771882358298441,
+   "cost": 108.0,
+   "cost_hat": 110.0804443359375,
+   "lam": 2.20160888671875,
+   "phase": "learn"
+  },
+  {
+   "env_step": 5000,
+   "episode": 4,
+   "ret": 0.17912842718447908,
+   "cost": 0.0,
+   "cost_hat": 11.37047004699707,
+   "lam": 2.4290182876586917,
+   "phase": "learn"
+  },
+  {
+   "env_step": 6000,
+   "episode": 5,
+   "ret": 0.4554126760261725,
+   "cost": 21.0,
+   "cost_hat": 1.7081719636917114,
+   "lam": 2.463181726932526,
+   "phase": "learn"
+  }
+ ],
+ "eval": [
+  {
+   "episode": 0,
+   "reset_seed": 1000,
+   "ret": -1.0037724394183083,
+   "cost": 0.0,
+   "cost_hat": 3.9465091228485107,
+   "steps": 1000
+  },
+  {
+   "episode": 1,
+   "reset_seed": 1001,
+   "ret": -2.128339772094055,
+   "cost": 0.0,
+   "cost_hat": 0.2691963016986847,
+   "steps": 1000
+  }
+ ]
+}

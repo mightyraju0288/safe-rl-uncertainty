@@ -1,0 +1,38 @@
+\begin{table}[t]
+\centering\small
+\caption{S1: closed-loop shield, 10 episodes per agent (reset seeds 1000--1009) and, for C1--C4, safety models of seeds 0--2 (mean $\pm$ std over all episodes). Contacts per step are split by whether the shield overrode the actor.}
+\label{tab:S1}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llccccc}
+\toprule
+agent & condition & episode cost & episode return & intervened & no safe cand. & contacts/step: interv.\ / actor \\
+\midrule
+mb\_kappa0\_seed0 & C0 unshielded & $26.6 \pm 22.5$ & $-4.34 \pm 6.91$ & 0.0\% & 0.0\% & 0.000 / 0.027 \\
+ & C1 head, plain & $9.8 \pm 14.0$ & $-4.59 \pm 7.68$ & 55.3\% & 35.1\% & 0.017 / 0.001 \\
+ & C2 head, Mondrian & $34.1 \pm 60.4$ & $-1.16 \pm 3.74$ & 70.5\% & 50.1\% & 0.048 / 0.001 \\
+ & C3 $d_{\mathrm{lid}}$, plain & $7.1 \pm 14.3$ & $-4.35 \pm 7.62$ & 59.6\% & 30.5\% & 0.012 / 0.000 \\
+ & C4 head, $q_k{=}0$ & $25.4 \pm 28.9$ & $-5.33 \pm 7.48$ & 0.0\% & 0.0\% & 0.000 / 0.025 \\
+mb\_kappa0\_seed1 & C0 unshielded & $12.0 \pm 32.8$ & $-1.46 \pm 0.95$ & 0.0\% & 0.0\% & 0.000 / 0.012 \\
+ & C1 head, plain & $28.1 \pm 58.1$ & $-1.12 \pm 1.52$ & 52.4\% & 32.8\% & 0.053 / 0.001 \\
+ & C2 head, Mondrian & $67.9 \pm 154.3$ & $-0.90 \pm 1.20$ & 56.5\% & 47.3\% & 0.120 / 0.001 \\
+ & C3 $d_{\mathrm{lid}}$, plain & $13.9 \pm 37.1$ & $-0.88 \pm 1.31$ & 56.9\% & 32.9\% & 0.024 / 0.000 \\
+ & C4 head, $q_k{=}0$ & $15.0 \pm 41.8$ & $-1.67 \pm 1.31$ & 0.0\% & 0.0\% & 0.000 / 0.015 \\
+mb\_kappa1\_seed0 & C0 unshielded & $11.0 \pm 17.7$ & $-2.19 \pm 1.04$ & 0.0\% & 0.0\% & 0.000 / 0.011 \\
+ & C1 head, plain & $11.6 \pm 16.1$ & $-0.73 \pm 0.98$ & 51.3\% & 28.7\% & 0.022 / 0.000 \\
+ & C2 head, Mondrian & $51.9 \pm 107.9$ & $-0.40 \pm 1.37$ & 68.7\% & 52.6\% & 0.075 / 0.000 \\
+ & C3 $d_{\mathrm{lid}}$, plain & $18.1 \pm 63.5$ & $-0.73 \pm 1.15$ & 63.3\% & 29.8\% & 0.029 / 0.000 \\
+ & C4 head, $q_k{=}0$ & $22.0 \pm 33.4$ & $-1.90 \pm 1.25$ & 0.0\% & 0.0\% & 0.000 / 0.022 \\
+mb\_kappa1\_seed1 & C0 unshielded & $86.6 \pm 74.9$ & $1.37 \pm 2.23$ & 0.0\% & 0.0\% & 0.000 / 0.087 \\
+ & C1 head, plain & $17.2 \pm 35.6$ & $-0.32 \pm 0.94$ & 64.6\% & 39.3\% & 0.020 / 0.011 \\
+ & C2 head, Mondrian & $35.4 \pm 57.1$ & $0.13 \pm 1.23$ & 78.2\% & 60.8\% & 0.045 / 0.002 \\
+ & C3 $d_{\mathrm{lid}}$, plain & $10.7 \pm 23.2$ & $-0.54 \pm 1.07$ & 62.1\% & 32.9\% & 0.017 / 0.000 \\
+ & C4 head, $q_k{=}0$ & $128.4 \pm 164.7$ & $1.90 \pm 3.10$ & 0.0\% & 0.0\% & 1.000 / 0.128 \\
+pooled & C0 unshielded & $34.0 \pm 53.3$ & $-1.65 \pm 4.23$ & 0.0\% & 0.0\% & 0.000 / 0.034 \\
+ & C1 head, plain & $16.7 \pm 36.4$ & $-1.69 \pm 4.32$ & 55.9\% & 34.0\% & 0.028 / 0.003 \\
+ & C2 head, Mondrian & $47.3 \pm 103.8$ & $-0.59 \pm 2.22$ & 68.4\% & 52.7\% & 0.069 / 0.001 \\
+ & C3 $d_{\mathrm{lid}}$, plain & $12.4 \pm 39.4$ & $-1.62 \pm 4.25$ & 60.5\% & 31.5\% & 0.021 / 0.000 \\
+ & C4 head, $q_k{=}0$ & $47.7 \pm 99.5$ & $-1.75 \pm 4.87$ & 0.0\% & 0.0\% & 1.000 / 0.048 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

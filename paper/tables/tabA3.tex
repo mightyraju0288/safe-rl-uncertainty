@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\caption{A-3: distance heads trained only on $d\ge g$ (cap 4); held-out layouts. Train-state counts are for seed 0.}
+\label{tab:A3}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{ccccc}
+\toprule
+gap $g$ & train states & AUROC vs non-contact & MAE on $d<g$ & mean $\hat d$ at contact \\
+\midrule
+0.25 & 32{,}194 & $0.902 \pm 0.026$ & $0.248 \pm 0.035$ & $0.29 \pm 0.03$ \\
+0.5 & 27{,}042 & $0.903 \pm 0.022$ & $0.245 \pm 0.035$ & $0.35 \pm 0.05$ \\
+1 & 19{,}904 & $0.879 \pm 0.033$ & $0.426 \pm 0.062$ & $-0.30 \pm 0.15$ \\
+2 & 10{,}411 & $0.873 \pm 0.036$ & $1.030 \pm 0.254$ & $-1.80 \pm 0.57$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

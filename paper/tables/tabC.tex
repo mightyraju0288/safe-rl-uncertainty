@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\caption{C1-b/C1-c: conformal lower bounds on held-out layouts, $\delta=0.1$, $H=15$, per-step target $1-\delta/H=0.9933$, trajectory target $0.90$. ``Accept'': share of truly safe / unsafe 15-step windows with $\min_k L_k\ge0$.}
+\label{tab:C}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccccc}
+\toprule
+bound & min per-step cov. & traj.\ cov. & width & contact-step cov. & accept safe / unsafe \\
+\midrule
+plain & $0.9965 \pm 0.0028$ & $0.995 \pm 0.004$ & $0.692 \pm 0.061$ & $0.957 \pm 0.022$ & 63.2\% / 0.6\% \\
+normalised ($\sigma_m+\sigma_{\mathrm{dyn}}$) & $0.9949 \pm 0.0021$ & $0.990 \pm 0.006$ & $0.692 \pm 0.075$ & $0.933 \pm 0.023$ & 56.1\% / 0.3\% \\
+normalised ($\sigma_m$ only) & $0.9958 \pm 0.0027$ & $0.991 \pm 0.006$ & $0.697 \pm 0.082$ & $0.950 \pm 0.019$ & 57.9\% / 0.2\% \\
+plain, D\_aux model & $0.9961 \pm 0.0037$ & $0.994 \pm 0.005$ & $0.684 \pm 0.070$ & $0.951 \pm 0.036$ & 63.3\% / 0.7\% \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

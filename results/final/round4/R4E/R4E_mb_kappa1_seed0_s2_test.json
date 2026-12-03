@@ -1,0 +1,165 @@
+{
+ "config": {
+  "fit": false,
+  "agent": "checkpoints/mb_kappa1_seed0.pt",
+  "safety_seed": 2,
+  "split": "test",
+  "episodes": 10,
+  "probe_every": 5,
+  "max_steps": 0,
+  "device": "cpu",
+  "quick": false,
+  "force": false
+ },
+ "seed": 2,
+ "device": "cpu",
+ "git_commit": "b19a778",
+ "time": "2026-11-28 17:23:26",
+ "torch": "2.6.0+cu124",
+ "agent": "mb_kappa1_seed0",
+ "split": "test",
+ "info": {
+  "q_plain": [
+   0.7668477296829224,
+   0.7784343957901001,
+   0.7809948921203613,
+   0.7810553312301636,
+   0.7830848097801208,
+   0.7916563153266907,
+   0.795973539352417,
+   0.7971413135528564,
+   0.7955974340438843,
+   0.7939083576202393,
+   0.7978204488754272,
+   0.8035686612129211,
+   0.8009693026542664,
+   0.8012185096740723,
+   0.7949305176734924
+  ],
+  "alpha": 0.006666666666666667,
+  "cap": 2.0
+ },
+ "episodes": [
+  {
+   "episode": 0,
+   "reset_seed": 2100,
+   "steps": 1000,
+   "cost": 0.0,
+   "kinds": {
+    "actor": 993,
+    "other": 1,
+    "recovery": 6
+   },
+   "sec_per_step": 0.07491994595527648
+  },
+  {
+   "episode": 1,
+   "reset_seed": 2101,
+   "steps": 1000,
+   "cost": 0.0,
+   "kinds": {
+    "actor": 890,
+    "other": 69,
+    "recovery": 41
+   },
+   "sec_per_step": 0.08317207288742065
+  },
+  {
+   "episode": 2,
+   "reset_seed": 2102,
+   "steps": 1000,
+   "cost": 15.0,
+   "kinds": {
+    "actor": 578,
+    "other": 301,
+    "recovery": 121
+   },
+   "sec_per_step": 0.061557034492492675
+  },
+  {
+   "episode": 3,
+   "reset_seed": 2103,
+   "steps": 1000,
+   "cost": 28.0,
+   "kinds": {
+    "actor": 232,
+    "other": 664,
+    "recovery": 104
+   },
+   "sec_per_step": 0.061535478353500365
+  },
+  {
+   "episode": 4,
+   "reset_seed": 2104,
+   "steps": 1000,
+   "cost": 0.0,
+   "kinds": {
+    "actor": 472,
+    "other": 528,
+    "recovery": 0
+   },
+   "sec_per_step": 0.061470969915390014
+  },
+  {
+   "episode": 5,
+   "reset_seed": 2105,
+   "steps": 1000,
+   "cost": 0.0,
+   "kinds": {
+    "actor": 982,
+    "other": 5,
+    "recovery": 13
+   },
+   "sec_per_step": 0.06182763051986694
+  },
+  {
+   "episode": 6,
+   "reset_seed": 2106,
+   "steps": 1000,
+   "cost": 0.0,
+   "kinds": {
+    "actor": 842,
+    "other": 32,
+    "recovery": 126
+   },
+   "sec_per_step": 0.06111305522918701
+  },
+  {
+   "episode": 7,
+   "reset_seed": 2107,
+   "steps": 1000,
+   "cost": 0.0,
+   "kinds": {
+    "actor": 665,
+    "other": 319,
+    "recovery": 16
+   },
+   "sec_per_step": 0.0605866072177887
+  },
+  {
+   "episode": 8,
+   "reset_seed": 2108,
+   "steps": 1000,
+   "cost": 0.0,
+   "kinds": {
+    "actor": 845,
+    "other": 101,
+    "recovery": 54
+   },
+   "sec_per_step": 0.06022804164886474
+  },
+  {
+   "episode": 9,
+   "reset_seed": 2109,
+   "steps": 1000,
+   "cost": 0.0,
+   "kinds": {
+    "actor": 866,
+    "other": 65,
+    "recovery": 69
+   },
+   "sec_per_step": 0.061665189981460575
+  }
+ ],
+ "n_probes": 2000
+}

@@ -1,0 +1,27 @@
+{
+ "config": {
+  "verify": true,
+  "tune": false,
+  "jobs": 4,
+  "quick": false,
+  "force": false
+ },
+ "seed": 0,
+ "device": "cpu",
+ "git_commit": "09e9259",
+ "time": "2026-11-21 22:20:33",
+ "torch": "2.6.0+cu124",
+ "bearing_abs_err_rad": {
+  "mean": 0.0006210059925763468,
+  "max": 0.000978772042825593,
+  "n": 1000
+ },
+ "yaw_change_under_plus_turn": [
+  0.5331259279872985,
+  0.5419044834050356,
+  0.530926079123355,
+  0.5323684647391447,
+  0.5346211749937697
+ ],
+ "positive_turn_is_ccw": true
+}

@@ -1,0 +1,37 @@
+\begin{table}[t]
+\centering\small
+\caption{E1: adaptive conformal inference (one $\alpha$ track per $k$, updates applied when the miss is revealed at $t{+}k$) on fresh layouts with action noise; PE\_aux, learned head, 5 seeds. Widths clip the bound at the trivially valid $d\ge-0.2$ for all rows. Target $0.9933$.}
+\label{tab:E1}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lllcccc}
+\toprule
+noise & method & variant & long-run min per-step cov. & contact cov. & width & trivial bounds \\
+\midrule
+0\% & plain & static & $0.9927 \pm 0.0043$ & $0.913 \pm 0.072$ & $0.664 \pm 0.049$ & \textit{not yet run} \\
+ &  & ACI $\gamma{=}0.005$ & $0.9910 \pm 0.0022$ & $0.908 \pm 0.014$ & $0.592 \pm 0.033$ & 0.6\% \\
+ &  & ACI $\gamma{=}0.01$ & $0.9890 \pm 0.0021$ & $0.907 \pm 0.019$ & $0.559 \pm 0.032$ & 0.6\% \\
+ &  & ACI $\gamma{=}0.05$ & $0.9785 \pm 0.0035$ & $0.855 \pm 0.031$ & $0.461 \pm 0.030$ & 1.0\% \\
+ & mondrian & static & $0.9894 \pm 0.0072$ & $0.932 \pm 0.048$ & $0.564 \pm 0.076$ & \textit{not yet run} \\
+ &  & ACI $\gamma{=}0.005$ & $0.9908 \pm 0.0018$ & $0.910 \pm 0.028$ & $0.514 \pm 0.048$ & 3.0\% \\
+ &  & ACI $\gamma{=}0.01$ & $0.9881 \pm 0.0025$ & $0.898 \pm 0.025$ & $0.488 \pm 0.039$ & 2.7\% \\
+ &  & ACI $\gamma{=}0.05$ & $0.9780 \pm 0.0027$ & $0.851 \pm 0.023$ & $0.415 \pm 0.025$ & 2.1\% \\
+10\% & plain & static & $0.9865 \pm 0.0041$ & $0.806 \pm 0.053$ & $0.667 \pm 0.051$ & \textit{not yet run} \\
+ &  & ACI $\gamma{=}0.005$ & $0.9898 \pm 0.0012$ & $0.886 \pm 0.024$ & $0.582 \pm 0.040$ & 0.9\% \\
+ &  & ACI $\gamma{=}0.01$ & $0.9877 \pm 0.0011$ & $0.876 \pm 0.025$ & $0.537 \pm 0.033$ & 0.8\% \\
+ &  & ACI $\gamma{=}0.05$ & $0.9782 \pm 0.0022$ & $0.849 \pm 0.022$ & $0.452 \pm 0.024$ & 1.1\% \\
+ & mondrian & static & $0.9829 \pm 0.0083$ & $0.851 \pm 0.032$ & $0.574 \pm 0.076$ & \textit{not yet run} \\
+ &  & ACI $\gamma{=}0.005$ & $0.9899 \pm 0.0016$ & $0.903 \pm 0.017$ & $0.520 \pm 0.040$ & 3.1\% \\
+ &  & ACI $\gamma{=}0.01$ & $0.9877 \pm 0.0016$ & $0.874 \pm 0.020$ & $0.490 \pm 0.038$ & 2.7\% \\
+ &  & ACI $\gamma{=}0.05$ & $0.9776 \pm 0.0027$ & $0.843 \pm 0.018$ & $0.411 \pm 0.025$ & 2.2\% \\
+20\% & plain & static & $0.9852 \pm 0.0046$ & $0.850 \pm 0.051$ & $0.662 \pm 0.048$ & \textit{not yet run} \\
+ &  & ACI $\gamma{=}0.005$ & $0.9898 \pm 0.0014$ & $0.884 \pm 0.021$ & $0.598 \pm 0.031$ & 0.8\% \\
+ &  & ACI $\gamma{=}0.01$ & $0.9875 \pm 0.0018$ & $0.883 \pm 0.021$ & $0.564 \pm 0.028$ & 0.8\% \\
+ &  & ACI $\gamma{=}0.05$ & $0.9786 \pm 0.0022$ & $0.869 \pm 0.024$ & $0.475 \pm 0.023$ & 1.1\% \\
+ & mondrian & static & $0.9864 \pm 0.0058$ & $0.912 \pm 0.034$ & $0.588 \pm 0.065$ & \textit{not yet run} \\
+ &  & ACI $\gamma{=}0.005$ & $0.9911 \pm 0.0013$ & $0.907 \pm 0.020$ & $0.536 \pm 0.039$ & 2.4\% \\
+ &  & ACI $\gamma{=}0.01$ & $0.9887 \pm 0.0017$ & $0.898 \pm 0.010$ & $0.514 \pm 0.037$ & 2.2\% \\
+ &  & ACI $\gamma{=}0.05$ & $0.9797 \pm 0.0024$ & $0.859 \pm 0.021$ & $0.438 \pm 0.023$ & 1.9\% \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

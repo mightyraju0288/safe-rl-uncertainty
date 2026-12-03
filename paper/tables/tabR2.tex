@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering\small
+\caption{R2a: learned margin head vs the analytic lidar distance $d_{\mathrm{lid}}$. Real-state rows: test layouts of seeds 0,1,2,3,4; imagined rows: PE\_aux rollouts, 5 seeds.}
+\label{tab:R2}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcc}
+\toprule
+quantity & learned head & $d_{\mathrm{lid}}$ (no training) \\
+\midrule
+A-1 AUROC, contact vs $d>0.25$ (real states) & $0.936 \pm 0.019$ & $1.000 \pm 0.000$ \\
+A-2 AUROC, contact vs non-contact & $0.902 \pm 0.027$ & $1.000 \pm 0.000$ \\
+MAE at contact (real states) & $0.396 \pm 0.037$ & $0.0000 \pm 0.0000$ \\
+imagined error at $k{=}15$: dynamics part & $0.080 \pm 0.006$ & $0.156 \pm 0.022$ \\
+imagined error at $k{=}15$: margin part & $0.138 \pm 0.016$ & $0.000 \pm 0.000$ \\
+plain bound: min per-step coverage & $0.9965 \pm 0.0028$ & $0.9916 \pm 0.0025$ \\
+plain bound: trajectory coverage & $0.995 \pm 0.004$ & $0.981 \pm 0.006$ \\
+plain bound: contact-step coverage & $0.957 \pm 0.022$ & $0.911 \pm 0.032$ \\
+plain bound: mean width & $0.692 \pm 0.061$ & $0.669 \pm 0.034$ \\
+accept truly safe windows & 63.2\% & 65.9\% \\
+accept truly unsafe windows & 0.6\% & 1.0\% \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

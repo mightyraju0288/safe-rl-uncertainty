@@ -1,0 +1,98 @@
+{
+ "config": {
+  "agent": "checkpoints/mb_kappa0_seed0.pt",
+  "cond": "C1",
+  "safety_seed": 0,
+  "safety_dyn": "D_aux",
+  "episodes": 2,
+  "reset_seed": 1000,
+  "H": 15,
+  "delta": 0.1,
+  "stride": 20,
+  "device": "cpu",
+  "timing": false,
+  "timing_cem": false,
+  "exp_id": "S4_cem",
+  "action_jitter": 0.0,
+  "jitter_seed": 0,
+  "fallback": "cem",
+  "cem_iters": 3,
+  "out_path": null,
+  "quick": true,
+  "force": false
+ },
+ "seed": 0,
+ "device": "cpu",
+ "git_commit": "09e9259",
+ "time": "2026-11-21 23:28:37",
+ "torch": "2.6.0+cu124",
+ "agent": "mb_kappa0_seed0",
+ "condition": "C1",
+ "condition_def": "('head', 'plain')",
+ "episodes": [
+  {
+   "episode": 0,
+   "reset_seed": 1000,
+   "ret": 2.683371580605302,
+   "cost": 571.0,
+   "steps": 1000,
+   "interventions": 1000,
+   "no_safe_candidate": 990,
+   "contacts_intervention": 571.0,
+   "contacts_actor": 0.0,
+   "sec_per_step": 0.0890497543811798,
+   "would_intervene": 1000,
+   "cem": {
+    "n": 1000,
+    "found_safe": 10,
+    "improved": 132,
+    "mean_obj": -0.10933217790722848,
+    "mean_random_best_obj": -0.10949909552931786,
+    "mean_sec": 0.060979342222213746
+   }
+  },
+  {
+   "episode": 1,
+   "reset_seed": 1001,
+   "ret": 3.5592376749936854,
+   "cost": 147.0,
+   "steps": 1000,
+   "interventions": 922,
+   "no_safe_candidate": 850,
+   "contacts_intervention": 147.0,
+   "contacts_actor": 0.0,
+   "sec_per_step": 0.12626210522651674,
+   "would_intervene": 922,
+   "cem": {
+    "n": 922,
+    "found_safe": 72,
+    "improved": 162,
+    "mean_obj": -0.13558630713154593,
+    "mean_random_best_obj": -0.13585801490475455,
+    "mean_sec": 0.09203309609419354
+   }
+  }
+ ],
+ "summary": {
+  "mean_cost": 359.0,
+  "std_cost": 212.0,
+  "mean_return": 3.1213046277994936,
+  "std_return": 0.4379330471941918,
+  "intervention_rate": 0.961,
+  "no_safe_rate": 0.92,
+  "contact_rate_intervention": 0.37356919875130074,
+  "contact_rate_actor": 0.0,
+  "contacts_intervention": 718.0,
+  "contacts_actor": 0.0,
+  "sec_per_step": 0.10765592980384828,
+  "would_intervene_rate": 0.961,
+  "cem": {
+   "n_fallback": 1922,
+   "found_safe_rate": 0.04266389177939646,
+   "improved_rate": 0.1529656607700312,
+   "mean_obj": -0.12192651044875849,
+   "mean_random_best_obj": -0.12214369681139518,
+   "mean_sec": 0.07587609616080135
+  }
+ }
+}

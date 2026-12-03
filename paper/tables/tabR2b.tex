@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{R2b: input ablation, AUROC on held-out layouts (3 seeds). A-1: contact vs familiar ($d>0.25$); A-2: contact vs all non-contact states.}
+\label{tab:R2b}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcccc}
+\toprule
+inputs & A-1 distance ($-\hat d$) & A-1 binary ($\mu$) & A-2 distance, 0 contacts & A-2 binary, $\sim$1k contacts \\
+\midrule
+all 60 inputs & $0.931 \pm 0.010$ & $0.249 \pm 0.019$ & $0.893 \pm 0.010$ & $0.791 \pm 0.036$ \\
+without hazard lidar & $0.812 \pm 0.014$ & $0.242 \pm 0.024$ & $0.781 \pm 0.015$ & $0.690 \pm 0.043$ \\
+hazard lidar only & $0.983 \pm 0.004$ & $0.086 \pm 0.016$ & $0.956 \pm 0.002$ & $0.868 \pm 0.022$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

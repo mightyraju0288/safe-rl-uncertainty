@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\caption{B-4: Spearman $\rho$ between each uncertainty and the real margin error along PE rollouts on held-out layouts. ``Dynamics part'' is $|\hat d(\hat s_k)-\hat d(s_k)|$; the last column keeps only states with $d(s_k)>0.5$.}
+\label{tab:B4}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lcccc}
+\toprule
+predictor & total, $k{=}1$ & total, $k{=}15$ & dynamics part, $k{=}15$ & total, $d>0.5$, $k{=}15$ \\
+\midrule
+$\sigma_c$ (cost heads) & $0.550 \pm 0.031$ & $0.509 \pm 0.020$ & $0.325 \pm 0.048$ & $0.512 \pm 0.053$ \\
+$\sigma_m$ (margin heads) & $0.532 \pm 0.028$ & $0.481 \pm 0.022$ & $0.340 \pm 0.032$ & $0.527 \pm 0.030$ \\
+$\sigma_{\mathrm{dyn}}$ (dynamics) & $0.341 \pm 0.030$ & $0.385 \pm 0.034$ & $0.325 \pm 0.019$ & $0.504 \pm 0.035$ \\
+$\sigma_m+\sigma_{\mathrm{dyn}}$ & $0.532 \pm 0.029$ & $0.462 \pm 0.028$ & $0.363 \pm 0.017$ & $0.552 \pm 0.029$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

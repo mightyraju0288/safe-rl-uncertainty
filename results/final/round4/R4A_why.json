@@ -1,0 +1,242 @@
+{
+ "mid": {
+  "all": {
+   "n_episodes": 600,
+   "cost_C5": 10.955,
+   "cost_C1": 31.795,
+   "cost_C0s": 26.91,
+   "d_C5_C0s": -15.955,
+   "d_C5_C0s_ci": [
+    -24.87375,
+    -6.506083333333342
+   ],
+   "d_C5_C1": -20.84,
+   "d_C5_C1_ci": [
+    -31.998625,
+    -9.849958333333333
+   ],
+   "ret_C5": -1.6137538662145625,
+   "ret_C1": -1.1111802632844532,
+   "ret_C0s": -2.3884545604994027,
+   "share_cost_C0s": null,
+   "C5_recovery_rate": 0.3052433333333333,
+   "C5_contacts_per_recovery_step": 0.03443154641652015,
+   "C5_certified_rate": 0.6511166666666667,
+   "C5_contacts_per_certified_step": 0.0004863439731742903,
+   "C5_committed_rate": 0.04364,
+   "C5_intervention_rate": 0.591785,
+   "C1_intervention_rate": 0.5662916666666666,
+   "C1_contacts_per_intervention_step": 0.05132808476197483,
+   "C1_contacts_per_actor_step": 0.006290709962532424,
+   "C1_no_cert_rate": 0.36627666666666664,
+   "C5_no_cert_rate": 0.3488833333333333,
+   "C5_kind_brake": 0.04541666666666667,
+   "C5_kind_tail": 0.055768333333333336,
+   "C5_kind_actor": 0.408215,
+   "C5_kind_other": 0.14171666666666666
+  },
+  "never_certified": {
+   "n_episodes": 152,
+   "cost_C5": 33.31578947368421,
+   "cost_C1": 29.723684210526315,
+   "cost_C0s": 30.49342105263158,
+   "d_C5_C0s": 2.8223684210526314,
+   "d_C5_C0s_ci": [
+    -27.138651315789474,
+    34.724671052631564
+   ],
+   "d_C5_C1": 3.5921052631578947,
+   "d_C5_C1_ci": [
+    -25.78996710526316,
+    34.816447368421045
+   ],
+   "ret_C5": -0.024744282524145546,
+   "ret_C1": -1.1762232619147892,
+   "ret_C0s": -3.140309697746608,
+   "share_cost_C0s": null,
+   "C5_recovery_rate": 1.0,
+   "C5_contacts_per_recovery_step": 0.03331578947368421,
+   "C5_certified_rate": 0.0,
+   "C5_contacts_per_certified_step": 0.0,
+   "C5_committed_rate": 0.0,
+   "C5_intervention_rate": 1.0,
+   "C1_intervention_rate": 0.7100065789473684,
+   "C1_contacts_per_intervention_step": 0.035266537559881767,
+   "C1_contacts_per_actor_step": 0.01615281653395041,
+   "C1_no_cert_rate": 0.4694144736842105,
+   "C5_no_cert_rate": 1.0,
+   "C5_kind_brake": 0.0,
+   "C5_kind_tail": 0.0,
+   "C5_kind_actor": 0.0,
+   "C5_kind_other": 0.0
+  },
+  "certified": {
+   "n_episodes": 448,
+   "cost_C5": 3.3683035714285716,
+   "cost_C1": 32.497767857142854,
+   "cost_C0s": 25.694196428571427,
+   "d_C5_C0s": -22.325892857142858,
+   "d_C5_C0s_ci": [
+    -29.54034598214286,
+    -16.238783482142857
+   ],
+   "d_C5_C1": -29.129464285714285,
+   "d_C5_C1_ci": [
+    -40.761328125,
+    -18.91261160714286
+   ],
+   "ret_C5": -2.152882117823811,
+   "ret_C1": -1.0891121030348747,
+   "ret_C0s": -2.1333608532191013,
+   "share_cost_C0s": null,
+   "C5_recovery_rate": 0.06952232142857143,
+   "C5_contacts_per_recovery_step": 0.039876709689847814,
+   "C5_certified_rate": 0.87203125,
+   "C5_contacts_per_certified_step": 0.0004863439731742903,
+   "C5_committed_rate": 0.05844642857142857,
+   "C5_intervention_rate": 0.45328348214285713,
+   "C1_intervention_rate": 0.51753125,
+   "C1_contacts_per_intervention_step": 0.05880424750058226,
+   "C1_contacts_per_actor_step": 0.004279514772422344,
+   "C1_no_cert_rate": 0.33128348214285713,
+   "C5_no_cert_rate": 0.12796875,
+   "C5_kind_brake": 0.060825892857142856,
+   "C5_kind_tail": 0.07468973214285714,
+   "C5_kind_actor": 0.5467165178571428,
+   "C5_kind_other": 0.18979910714285714
+  },
+  "share_of_reduction_vs_C0s_from_certified_episodes": 1.0448135380758383,
+  "nocert_spread_C5": {
+   "share_eps_zero": 0.058333333333333334,
+   "share_eps_mid": 0.655,
+   "share_eps_ge90": 0.2866666666666667,
+   "n": 600
+  },
+  "nocert_spread_C1": {
+   "share_eps_zero": 0.058333333333333334,
+   "share_eps_mid": 0.72,
+   "share_eps_ge90": 0.22166666666666668,
+   "n": 600
+  }
+ },
+ "ctl": {
+  "all": {
+   "n_episodes": 150,
+   "cost_C5": 8.593333333333334,
+   "cost_C1": 61.026666666666664,
+   "cost_C0s": 58.38,
+   "d_C5_C0s": -49.78666666666667,
+   "d_C5_C0s_ci": [
+    -60.24666666666667,
+    -34.43983333333333
+   ],
+   "d_C5_C1": -52.43333333333333,
+   "d_C5_C1_ci": [
+    -85.90666666666667,
+    -22.032166666666686
+   ],
+   "ret_C5": -2.90141183645584,
+   "ret_C1": -0.4820136619432024,
+   "ret_C0s": 20.69534172835188,
+   "share_cost_C0s": null,
+   "C5_recovery_rate": 0.30876,
+   "C5_contacts_per_recovery_step": 0.02705445437664637,
+   "C5_certified_rate": 0.6311066666666667,
+   "C5_contacts_per_certified_step": 0.00027464982147761604,
+   "C5_committed_rate": 0.06013333333333333,
+   "C5_intervention_rate": 0.6963533333333334,
+   "C1_intervention_rate": 0.74942,
+   "C1_contacts_per_intervention_step": 0.07379929367599833,
+   "C1_contacts_per_actor_step": 0.0228270412642669,
+   "C1_no_cert_rate": 0.4179866666666667,
+   "C5_no_cert_rate": 0.36889333333333335,
+   "C5_kind_brake": 0.03580666666666667,
+   "C5_kind_tail": 0.072,
+   "C5_kind_actor": 0.3036466666666667,
+   "C5_kind_other": 0.21965333333333334
+  },
+  "never_certified": {
+   "n_episodes": 38,
+   "cost_C5": 24.18421052631579,
+   "cost_C1": 59.76315789473684,
+   "cost_C0s": 53.94736842105263,
+   "d_C5_C0s": -29.763157894736842,
+   "d_C5_C0s_ci": [
+    -62.68486842105263,
+    24.79013157894736
+   ],
+   "d_C5_C1": -35.578947368421055,
+   "d_C5_C1_ci": [
+    -116.26973684210525,
+    36.71249999999997
+   ],
+   "ret_C5": -0.026266859588815035,
+   "ret_C1": -0.06253175098714428,
+   "ret_C0s": 20.58163047358559,
+   "share_cost_C0s": null,
+   "C5_recovery_rate": 1.0,
+   "C5_contacts_per_recovery_step": 0.02418421052631579,
+   "C5_certified_rate": 0.0,
+   "C5_contacts_per_certified_step": 0.0,
+   "C5_committed_rate": 0.0,
+   "C5_intervention_rate": 1.0,
+   "C1_intervention_rate": 0.8792894736842105,
+   "C1_contacts_per_intervention_step": 0.043755424535360486,
+   "C1_contacts_per_actor_step": 0.1763679965118814,
+   "C1_no_cert_rate": 0.5483684210526316,
+   "C5_no_cert_rate": 1.0,
+   "C5_kind_brake": 0.0,
+   "C5_kind_tail": 0.0,
+   "C5_kind_actor": 0.0,
+   "C5_kind_other": 0.0
+  },
+  "certified": {
+   "n_episodes": 112,
+   "cost_C5": 3.3035714285714284,
+   "cost_C1": 61.455357142857146,
+   "cost_C0s": 59.88392857142857,
+   "d_C5_C0s": -56.580357142857146,
+   "d_C5_C0s_ci": [
+    -62.910937499999996,
+    -50.4375
+   ],
+   "d_C5_C1": -58.151785714285715,
+   "d_C5_C1_ci": [
+    -95.46696428571428,
+    -28.303348214285716
+   ],
+   "ret_C5": -3.8769074536071506,
+   "ret_C1": -0.624337881731865,
+   "ret_C0s": 20.733922332647584,
+   "share_cost_C0s": null,
+   "C5_recovery_rate": 0.07423214285714286,
+   "C5_contacts_per_recovery_step": 0.04017320182824152,
+   "C5_certified_rate": 0.8452321428571429,
+   "C5_contacts_per_certified_step": 0.00027464982147761604,
+   "C5_committed_rate": 0.08053571428571428,
+   "C5_intervention_rate": 0.5933303571428571,
+   "C1_intervention_rate": 0.7053571428571429,
+   "C1_contacts_per_intervention_step": 0.08650632911392406,
+   "C1_contacts_per_actor_step": 0.001484848484848485,
+   "C1_no_cert_rate": 0.37375,
+   "C5_no_cert_rate": 0.15476785714285715,
+   "C5_kind_brake": 0.04795535714285714,
+   "C5_kind_tail": 0.09642857142857143,
+   "C5_kind_actor": 0.40666964285714285,
+   "C5_kind_other": 0.29417857142857146
+  },
+  "share_of_reduction_vs_C0s_from_certified_episodes": 0.8485538296732726,
+  "nocert_spread_C5": {
+   "share_eps_zero": 0.05333333333333334,
+   "share_eps_mid": 0.6466666666666666,
+   "share_eps_ge90": 0.3,
+   "n": 150
+  },
+  "nocert_spread_C1": {
+   "share_eps_zero": 0.04666666666666667,
+   "share_eps_mid": 0.7133333333333334,
+   "share_eps_ge90": 0.24,
+   "n": 150
+  }
+ }
+}

@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\small
+\caption{R3 and R2a (imagined states): conformal lower bounds from PE\_aux rollouts on held-out layouts (5 seeds), per-step target $0.9933$. Mondrian: one quantile per bin of the predicted margin. $d_{\mathrm{lid}}$: analytic lidar distance of the decoded imagined observation.}
+\label{tab:R3}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llccccccc}
+\toprule
+scorer & method & min per-step cov. & traj.\ cov. & contact cov. & contact, 10\% noise & contact, 20\% noise & width & accept safe / unsafe \\
+\midrule
+learned head & plain & $0.9965 \pm 0.0028$ & $0.995 \pm 0.004$ & $0.957 \pm 0.022$ & $0.806 \pm 0.053$ & $0.850 \pm 0.051$ & $0.692 \pm 0.061$ & 63.2\% / 0.6\% \\
+learned head & normalised & $0.9949 \pm 0.0021$ & $0.990 \pm 0.006$ & $0.933 \pm 0.023$ & $0.876 \pm 0.040$ & $0.851 \pm 0.083$ & $0.692 \pm 0.075$ & 56.1\% / 0.3\% \\
+learned head & mondrian & $0.9947 \pm 0.0037$ & $0.991 \pm 0.007$ & $0.978 \pm 0.026$ & $0.851 \pm 0.032$ & $0.912 \pm 0.034$ & $0.577 \pm 0.094$ & 60.1\% / 0.2\% \\
+$d_{\mathrm{lid}}$ & plain & $0.9916 \pm 0.0025$ & $0.981 \pm 0.006$ & $0.911 \pm 0.032$ & $0.898 \pm 0.024$ & $0.918 \pm 0.022$ & $0.669 \pm 0.034$ & 65.9\% / 1.0\% \\
+$d_{\mathrm{lid}}$ & mondrian & $0.9920 \pm 0.0019$ & $0.980 \pm 0.003$ & $0.950 \pm 0.034$ & $0.936 \pm 0.027$ & $0.956 \pm 0.020$ & $0.551 \pm 0.044$ & 61.4\% / 0.3\% \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

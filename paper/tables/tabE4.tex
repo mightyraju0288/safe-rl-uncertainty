@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering\small
+\caption{E4: headline numbers with seeds 0--2 vs seeds 0--4 (each seed has its own layout split). ``Outside'': the 5-seed mean differs from the 3-seed mean by more than the 3-seed std.}
+\label{tab:E4}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lccc}
+\toprule
+quantity & 3 seeds & 5 seeds & outside 3-seed band \\
+\midrule
+A-1 distance AUROC & $0.9309 \pm 0.0100$ & $0.9359 \pm 0.0191$ & no \\
+A-1 binary mu AUROC & $0.2492 \pm 0.0192$ & $0.2612 \pm 0.0477$ & no \\
+A-2 distance (0 contacts) AUROC & $0.8931 \pm 0.0097$ & $0.9018 \pm 0.0267$ & no \\
+A-2 binary (~1k contacts) AUROC & $0.7913 \pm 0.0362$ & $0.7895 \pm 0.0365$ & no \\
+A-5 SNGP $\sigma$$\to$error AUROC & $0.8706 \pm 0.0217$ & $0.8507 \pm 0.0515$ & no \\
+A-5 ensemble $\sigma$$\to$error AUROC & $0.7068 \pm 0.0166$ & $0.7105 \pm 0.0255$ & no \\
+B-1 obs RMSE k=15 (D) & $0.2459 \pm 0.0149$ & $0.2487 \pm 0.0264$ & no \\
+B-1 obs RMSE k=15 (PE\_aux) & $0.2732 \pm 0.0150$ & $0.2714 \pm 0.0251$ & no \\
+B-4 rho $\sigma$\_c k=15 & $0.5142 \pm 0.0241$ & $0.5089 \pm 0.0201$ & no \\
+B-4 rho $\sigma$\_m k=15 & $0.4818 \pm 0.0273$ & $0.4806 \pm 0.0215$ & no \\
+B-4 rho $\sigma$\_dyn k=15 & $0.3801 \pm 0.0401$ & $0.3849 \pm 0.0344$ & no \\
+C1-a dynamics part k=15 & $0.0825 \pm 0.0035$ & $0.0796 \pm 0.0058$ & no \\
+C1-a margin part k=15 & $0.1345 \pm 0.0081$ & $0.1380 \pm 0.0162$ & no \\
+C1-b plain min per-step coverage & $0.9958 \pm 0.0032$ & $0.9965 \pm 0.0028$ & no \\
+C1-b plain trajectory coverage & $0.9935 \pm 0.0045$ & $0.9946 \pm 0.0041$ & no \\
+C1-b plain width & $0.7034 \pm 0.0480$ & $0.6922 \pm 0.0609$ & no \\
+C1-b plain accept safe & $0.6181 \pm 0.0426$ & $0.6321 \pm 0.0704$ & no \\
+C1-c plain contact-step coverage & $0.9491 \pm 0.0248$ & $0.9573 \pm 0.0219$ & no \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

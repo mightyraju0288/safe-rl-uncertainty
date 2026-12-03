@@ -1,0 +1,83 @@
+{
+ "config": {
+  "agent": "scripted",
+  "cond": "C7",
+  "safety_seed": 0,
+  "episodes": 2,
+  "reset_seed": 1000,
+  "device": "cpu",
+  "quick": true,
+  "force": false
+ },
+ "seed": 0,
+ "device": "cpu",
+ "git_commit": "6957659",
+ "time": "2026-11-28 16:07:18",
+ "torch": "2.6.0+cu124",
+ "agent": "scripted",
+ "condition": "C7",
+ "condition_def": "Recovery RL (Q_risk switch, grid recovery)",
+ "info": {
+  "q": [
+   0.6854672431945801,
+   0.6803009510040283,
+   0.6835808753967285,
+   0.6820018291473389,
+   0.6813459396362305,
+   0.6792035698890686,
+   0.680933952331543,
+   0.6824946403503418,
+   0.6875886917114258,
+   0.6873101592063904,
+   0.6877222061157227,
+   0.6865993738174438,
+   0.6911814212799072,
+   0.6936483979225159,
+   0.6959719657897949
+  ],
+  "eps_risk": 0.10305498198419809
+ },
+ "episodes": [
+  {
+   "episode": 0,
+   "reset_seed": 1000,
+   "ret": -0.0494936944644262,
+   "cost": 55.0,
+   "steps": 1000,
+   "interventions": 566,
+   "no_safe_candidate": 1000,
+   "contacts_intervention": 35.0,
+   "contacts_actor": 20.0,
+   "would_intervene": 1000,
+   "steps_recovery": 1000,
+   "contacts_recovery": 55.0,
+   "risk_switches": 566,
+   "contacts_switch": 35.0,
+   "sec_per_step": 0.025349310874938965
+  },
+  {
+   "episode": 1,
+   "reset_seed": 1001,
+   "ret": 0.2368677282167322,
+   "cost": 430.0,
+   "steps": 1000,
+   "interventions": 517,
+   "no_safe_candidate": 1000,
+   "contacts_intervention": 215.0,
+   "contacts_actor": 215.0,
+   "would_intervene": 1000,
+   "steps_recovery": 1000,
+   "contacts_recovery": 430.0,
+   "risk_switches": 517,
+   "contacts_switch": 215.0,
+   "sec_per_step": 0.025669976711273194
+  }
+ ],
+ "summary": {
+  "mean_cost": 242.5,
+  "mean_return": 0.093687016876153,
+  "intervention_rate": 0.5415,
+  "no_safe_rate": 1.0,
+  "share_contacts_recovery": 1.0
+ }
+}

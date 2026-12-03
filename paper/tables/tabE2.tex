@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering\small
+\caption{E2: data collected by trained policies (reset seeds 1000--1009), evaluated with the heads, PE\_aux models and calibration quantiles of seeds 0--2 without retraining or recalibration. ACI uses $\gamma=0.005$, chosen on the noise data.}
+\label{tab:E2}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llllcccc}
+\toprule
+policy & contact rate & head AUROC (real) & bound & min per-step cov. & contact cov. & width & accept safe \\
+\midrule
+mb\_kappa0\_seed0 & 2.5\% & $0.951 \pm 0.006$ & plain & $0.9961 \pm 0.0004$ & $0.913 \pm 0.036$ & $0.703 \pm 0.048$ & 69.7\% \\
+ &  &  & mondrian & $0.9957 \pm 0.0009$ & $0.945 \pm 0.022$ & $0.621 \pm 0.065$ & 67.4\% \\
+ &  &  & mondrian+ACI & $0.9911 \pm 0.0002$ & $0.832 \pm 0.060$ & $0.529 \pm 0.020$ & 67.9\% \\
+mb\_kappa0\_seed1 & 0.8\% & $0.710 \pm 0.040$ & plain & $0.9907 \pm 0.0068$ & $0.804 \pm 0.138$ & $0.703 \pm 0.048$ & 58.2\% \\
+ &  &  & mondrian & $0.9911 \pm 0.0049$ & $0.943 \pm 0.056$ & $0.620 \pm 0.062$ & 55.8\% \\
+ &  &  & mondrian+ACI & $0.9928 \pm 0.0013$ & $0.968 \pm 0.014$ & $0.496 \pm 0.050$ & 59.8\% \\
+mb\_kappa1\_seed0 & 2.3\% & $0.935 \pm 0.003$ & plain & $0.9964 \pm 0.0021$ & $0.911 \pm 0.084$ & $0.703 \pm 0.048$ & 70.6\% \\
+ &  &  & mondrian & $0.9907 \pm 0.0099$ & $0.943 \pm 0.031$ & $0.580 \pm 0.101$ & 69.9\% \\
+ &  &  & mondrian+ACI & $0.9910 \pm 0.0038$ & $0.839 \pm 0.013$ & $0.470 \pm 0.014$ & 69.3\% \\
+mb\_kappa1\_seed1 & 6.7\% & $0.747 \pm 0.014$ & plain & $0.9803 \pm 0.0062$ & $0.824 \pm 0.074$ & $0.703 \pm 0.048$ & 25.1\% \\
+ &  &  & mondrian & $0.9868 \pm 0.0018$ & $0.896 \pm 0.045$ & $0.694 \pm 0.009$ & 19.8\% \\
+ &  &  & mondrian+ACI & $0.9901 \pm 0.0006$ & $0.896 \pm 0.017$ & $0.631 \pm 0.014$ & 22.1\% \\
+ppo\_lag\_seed0 & 2.4\% & $0.926 \pm 0.025$ & plain & $0.9972 \pm 0.0039$ & $0.935 \pm 0.091$ & $0.703 \pm 0.048$ & 73.3\% \\
+ &  &  & mondrian & $0.9983 \pm 0.0015$ & $0.966 \pm 0.038$ & $0.580 \pm 0.094$ & 70.9\% \\
+ &  &  & mondrian+ACI & $0.9953 \pm 0.0003$ & $0.946 \pm 0.010$ & $0.400 \pm 0.022$ & 77.2\% \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

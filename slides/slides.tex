@@ -1,0 +1,360 @@
+% Deck for a 15-minute talk. Build: bash scripts/build_latex.sh. Numbers: numbers.tex and numbers_followup.tex (generated from
+% logged results by scripts/make_paper_assets.py / make_followup_assets.py); figures: figures/. Do not type numbers by hand.
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{default}
+\usecolortheme{seahorse}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\usepackage{amsmath,amssymb,booktabs}
+\input{numbers.tex}
+\input{numbers_followup.tex}
+\input{numbers_followup2.tex}
+\input{numbers_round4.tex}
+\input{authors.tex}
+\newcommand{\dhat}{\hat d}
+\newcommand{\dlid}{d_{\mathrm{lid}}}
+\newcommand{\sdyn}{\sigma_{\mathrm{dyn}}}
+\definecolor{tk}{HTML}{1E40AF}
+\newcommand{\takeaway}[1]{\vfill\begin{beamercolorbox}[wd=0.97\textwidth,sep=4pt]{block body}\color{tk}\textbf{Takeaway:} #1\end{beamercolorbox}}
+\newcommand{\limitsnote}{{\scriptsize\color{gray} \nSeeds{} seeds $\cdot$ random-policy data $\cdot$ vector obs $\cdot$ small MLP world model $\cdot$ held-out layouts}}
+
+\title{Predict the Margin, Not the Label}
+\subtitle{Calibrated Safety Margins for Imagined Rollouts}
+\author{Aditya Bhardwaj \and \SecondAuthor}
+\institute{CS F317 Reinforcement Learning, BITS Pilani}
+\date{}
+
+\begin{document}
+
+% 1 ---------------------------------------------------------------------------------------------
+\begin{frame}
+\titlepage
+\centering
+\textbf{Thesis:} for safety in imagination, \emph{what} you predict matters more than how you estimate its uncertainty --
+predict a margin, calibrate it, and measure where the calibration breaks.
+\end{frame}
+
+% 2 ---------------------------------------------------------------------------------------------
+\begin{frame}{Problem and the midsem failure}
+\begin{columns}
+\column{0.52\textwidth}
+\begin{itemize}
+\item CMDP: $\max_\pi J^R$ s.t.\ $J^C\le b$; SafeDreamer-style agents score \emph{imagined} states with cost heads.
+\item \texttt{SafetyPointGoal1}: 60-D lidar/IMU obs, 8 hazards (radius 0.2), new layout per episode; cost iff signed distance $d\le0$.
+\item Midsem: $K=5$ cost heads, plan with $\mu_c+\kappa\sigma_c$.
+\item On unseen hazards: AUROC $\nMidMuSig$ -- \textbf{below chance}. Disagreement predicted model \emph{error}
+(AUROC $\nMidErrRange$), not danger.
+\end{itemize}
+\column{0.48\textwidth}
+\includegraphics[width=\linewidth]{figures/figA1_zero_contact.png}
+\end{columns}
+\takeaway{Ensemble disagreement on a binary cost is an error signal, not a danger signal.}
+\end{frame}
+
+% 3 ---------------------------------------------------------------------------------------------
+\begin{frame}{Two reasons imagined safety fails}
+\begin{itemize}
+\item \textbf{What is predicted.} On safe data every binary label is 0: no warning before contact; all heads share the ``safe'' bias.
+A continuous margin $d(s)=\min_i\lVert p(s)-h_i\rVert-r$ is informative everywhere.
+\item \textbf{Where the imagined future goes.} If the dynamics model drifts, every head judges the same wrong state:
+\[
+\underbrace{\dhat(\hat s_k)-d(s_k)}_{\text{total}}=\underbrace{\dhat(\hat s_k)-\dhat(s_k)}_{\text{dynamics part}}+\underbrace{\dhat(s_k)-d(s_k)}_{\text{margin part}}
+\]
+\item Claims: (1) margin beats labels on unseen hazards; (2) dynamics uncertainty $\sdyn$ sees errors $\sigma_c$ cannot;
+(3) a conformal bound on the future margin holds on unseen layouts.
+\end{itemize}
+\takeaway{Fix the target first; put uncertainty on the component that is actually wrong.}
+\end{frame}
+
+% 4 ---------------------------------------------------------------------------------------------
+\begin{frame}{Method: a calibrated lower bound on the future margin}
+For a state and a planned $H$-step action sequence, find $L_1..L_H$ with
+\[\Pr\big(d(s_{t+k})\ge L_k\ \forall k\le H\big)\ \ge\ 1-\delta\ \text{on unseen layouts};\qquad\text{accept plan if }\min_kL_k\ge0.\]
+\begin{itemize}
+\item Split conformal on calibration layouts: $q_k$ = $\lceil(n+1)(1-\alpha)\rceil$-th smallest $|\dhat(\hat s_k)-d(s_k)|$;
+$L_k=\dhat(\hat s_k)-q_k$.
+\item Union bound: $\alpha=\delta/H$; we use $\delta=0.1$, $H=15$ (per-step target $\nTargetStep$).
+\item \textbf{Mondrian}: one $q_{k,g}$ per bin $g$ of the predicted margin $\Rightarrow$ coverage \emph{within} each bin.
+\item Layout split 36/12/12 per seed; targets capped at 2 ($\min(d,2)\le d$ keeps the bound valid).
+\end{itemize}
+\takeaway{A plan is safe only if its calibrated worst-case margin stays non-negative.}
+\end{frame}
+
+% 5 ---------------------------------------------------------------------------------------------
+\begin{frame}{A-1 / A-2: zero-contact margin vs binary labels}
+\begin{columns}
+\column{0.56\textwidth}
+\includegraphics[width=\linewidth]{figures/figA1_zero_contact.png}
+\column{0.44\textwidth}
+\small
+\begin{itemize}
+\item Zero contacts in training: margin $\nAoneDist$ vs binary $\mu_c$ $\nAoneBinMu$.
+\item Binary with \nAtwoContacts{} contacts: $\nAtwoBinAll$; margin with \textbf{zero}: $\nAtwoDistZero$.
+\item Values biased: at contacts $\dhat=\nAoneDhatContact$; error on unseen gap $\nAthreeMaeSmall\to\nAthreeMaeTwo$ (A-3).
+\end{itemize}
+\end{columns}
+\limitsnote
+\takeaway{The label matters more than a thousand contacts -- but the margin ranks danger, it does not yet measure it.}
+\end{frame}
+
+% 6 ---------------------------------------------------------------------------------------------
+\begin{frame}{R2: the sensor already contains the margin}
+\begin{columns}
+\column{0.5\textwidth}
+\small
+\begin{itemize}
+\item Pseudo-lidar reads $\max(0,3-\rho)/3$ for a hazard at centre distance $\rho$ $\Rightarrow$
+$\dlid=3(1-\max_j o^{\mathrm{lid}}_j)-0.2$.
+\item Exact on real states: max error $\nRtwoaMaxErr$; A-1 AUROC $\nRtwoaAoneLid$.
+\item On \emph{imagined} states it inherits dynamics error: total error $\nRthreePeLidPartTot$ vs head $\nRthreePeHeadPartTot$;
+bound width $\nRthreePeLidPlainWidth$ vs $\nRthreePeHeadPlainWidth$.
+\item R2b: lidar inputs only: $\nRtwobOnlyLidAoneDist$ (all inputs $\nRtwobAllAoneDist$, no lidar $\nRtwobNoLidAoneDist$);
+binary head below chance in every variant.
+\end{itemize}
+\column{0.5\textwidth}
+\centering\scriptsize
+\begin{tabular}{lcc}
+\toprule
+& learned head & $\dlid$\\
+\midrule
+A-1 AUROC (real) & $\nRtwoaAoneHead$ & $\nRtwoaAoneLid$\\
+MAE at contact & $\nRtwoaMaeHead$ & $\nRtwoaMaeLid$\\
+min per-step cov. & $\nRthreePeHeadPlainMinStep$ & $\nRthreePeLidPlainMinStep$\\
+accept safe plans & \nRthreePeHeadPlainSafeAcc & \nRthreePeLidPlainSafeAcc\\
+\bottomrule
+\end{tabular}
+\end{columns}
+\takeaway{Here a learned margin does not beat reading the sensor; it is needed where no such sensor exists (pixels).}
+\end{frame}
+
+% 7 ---------------------------------------------------------------------------------------------
+\begin{frame}{B-1 / B-3 / C1-a: dynamics error grows, but the margin error dominates}
+\begin{columns}
+\column{0.5\textwidth}
+\includegraphics[width=\linewidth]{figures/figB1_error_vs_k.png}
+\column{0.5\textwidth}
+\includegraphics[width=\linewidth]{figures/figC1a_decomposition.png}
+\end{columns}
+\small
+Obs RMSE $\nBoneObsOne\to\nBoneObsFifteen$ over 15 steps (D); PE\_aux not better ($\nBthreeObsFifteen$). Dynamics part
+$\nConeDynOne\to\nConeDynFifteen$ vs margin part flat at $\nConeMarFifteen$. B-4 at $k$=15: $\rho(\sigma_c)=\nBfourRhoC$,
+$\rho(\sdyn)=\nBfourRhoDyn$.
+\takeaway{Claim 2 is a negative result at $H=15$: there is little dynamics error for $\sdyn$ to find.}
+\end{frame}
+
+% 7b --------------------------------------------------------------------------------------------
+\begin{frame}{E3: longer horizons -- the premise appears, the payoff does not}
+\begin{columns}
+\column{0.62\textwidth}
+\includegraphics[width=\linewidth]{figures/figE3_horizon.png}
+\column{0.38\textwidth}
+\small
+\begin{itemize}
+\item Dynamics part overtakes margin part at $k=\nEthreePeFirstKFifty$ (PE\_aux), $k=\nEthreeDauxFirstKFifty$ (D\_aux).
+\item At $k=50$: dynamics $\nEthreePeDynEndFifty$ vs margin $\nEthreePeMarEndFifty$.
+\item But $\rho(\sdyn)=\nEthreePeRhoSigDynFifty$ vs $\rho(\sigma_c)=\nEthreePeRhoSigCFifty$; only far from hazards does $\sdyn$ win
+($\nEthreePeRhoFarSigDynFifty$ vs $\nEthreePeRhoFarSigCFifty$).
+\end{itemize}
+\end{columns}
+\takeaway{Dynamics error dominates beyond ${\sim}\nEthreePeFirstKFifty$ steps, yet $\sdyn$ is still not the better signal overall.}
+\end{frame}
+
+% 8 ---------------------------------------------------------------------------------------------
+\begin{frame}{R1: is imagination really optimistic?}
+\begin{columns}
+\column{0.52\textwidth}
+\includegraphics[width=\linewidth]{figures/figR1_reliability.png}
+\column{0.48\textwidth}
+\small
+\begin{itemize}
+\item B-2 said: imagined $<$ real in \nBtwoUnder{} of costly windows. That conditions on the outcome.
+\item Mirror: imagined $>$ real in \nRoneOver{} of cost-free windows.
+\item Over all windows: $\Sigma$imagined/$\Sigma$real $=\nRoneRatio$ (per agent \nRoneRatioRange); mean error $\nRoneSignedAll$.
+\end{itemize}
+\end{columns}
+\takeaway{Mostly a selection effect: imagined cost is compressed and optimistic in aggregate, not wrong in \nBtwoUnder{} of cases.}
+\end{frame}
+
+% 9 ---------------------------------------------------------------------------------------------
+\begin{frame}{C1-b / R3: coverage holds on average; Mondrian fixes contact states}
+\begin{columns}
+\column{0.6\textwidth}
+\includegraphics[width=\linewidth]{figures/figR3_mondrian.png}
+\column{0.4\textwidth}
+\small
+\begin{itemize}
+\item Plain: per-step $\nRthreePeHeadPlainMinStep$ vs $\nTargetStep$; at contact $\nRthreePeHeadPlainContact$.
+\item Mondrian: at contact $\nRthreePeHeadMonContact$, width $\nRthreePeHeadPlainWidth\to\nRthreePeHeadMonWidth$.
+\item Accept safe / unsafe: plain \nRthreePeHeadPlainSafeAcc{} / \nRthreePeHeadPlainUnsafeAcc; Mondrian
+\nRthreePeHeadMonSafeAcc{} / \nRthreePeHeadMonUnsafeAcc.
+\item Normalised by $\sigma_m+\sdyn$: no gain.
+\end{itemize}
+\end{columns}
+\limitsnote
+\takeaway{Calibrate per predicted-margin group: tighter on average, honest where it matters.}
+\end{frame}
+
+% 10 --------------------------------------------------------------------------------------------
+\begin{frame}{C1-d / E1: action noise, and adaptive conformal inference}
+\begin{columns}
+\column{0.6\textwidth}
+\includegraphics[width=\linewidth]{figures/figE1_aci.png}
+\column{0.4\textwidth}
+\small
+\begin{itemize}
+\item Calibrated without noise; tested with Gaussian action noise on fresh layouts.
+\item ACI: $\alpha_{t+1}=\alpha_t+\gamma(\alpha-\mathrm{err}_t)$, one track per $k$, miss revealed at $t+k$; $\gamma=\nEoneGamma$.
+\item 10\% noise, min per-step: $\nEonePlainStaticMinStepTen\to\nEonePlainAciMinStepTen$; width
+$\nEonePlainStaticWidthTen\to\nEonePlainAciWidthTen$.
+\item Contact: $\nEonePlainStaticContactTen\to\nEonePlainAciContactTen$.
+\end{itemize}
+\end{columns}
+\takeaway{ACI moves coverage the right way with narrower bounds, but does not reach the target.}
+\end{frame}
+
+% 10b -------------------------------------------------------------------------------------------
+\begin{frame}{E2: trained-policy shift, no recalibration}
+\begin{columns}
+\column{0.6\textwidth}
+\includegraphics[width=\linewidth]{figures/figE2_shift.png}
+\column{0.4\textwidth}
+\small
+\begin{itemize}
+\item \nEtwoNPol{} agents, contact rates \nEtwoContactRange.
+\item Head AUROC on their states: \nEtwoHeadAurocRange{} ($\dlid$ exact).
+\item Plain bound within tolerance on \nEtwoPlainNPass{}/\nEtwoNPol{} policies; Mondrian+ACI \nEtwoMonAciNPass{}/\nEtwoNPol.
+\item Contact coverage: \nEtwoPlainContactRange{} (plain).
+\end{itemize}
+\end{columns}
+\takeaway{The guarantee transfers to policy shift on average -- not at contact.}
+\end{frame}
+
+% 10c -------------------------------------------------------------------------------------------
+\begin{frame}{Reproducibility: closed-loop cost is chaotic}
+\small
+\begin{itemize}
+\item The shield runs the actor on a batch and executes row 0: up to $\nDetMaxDiff$ from the batch-of-one path, and MuJoCo
+amplifies it. The first run's baseline C0 used the direct path, so C4 (almost no intervention) showed \nOldCfourCost{} vs \nOldCzeroCost.
+\item Fix: shadow baseline \textbf{C0s} -- full shield computation, actor's batched action always executed. C4 $=$ C0s on
+\nMidCfourVsCzsEqual{} of \nMidCfourVsCzsPairs{} pairs.
+\item Noise floor: $10^{-6}$ action jitter changes the cost of \nNoiseFracChanged{} of episodes (mean spread \nNoiseMeanSpread, max \nNoiseMaxSpread).
+\item So: pairs = (agent, reset seed 1000--1049), bootstrap CI of the mean difference, median, Wilcoxon $p$, CVaR$_{90}$.
+\end{itemize}
+\centering\includegraphics[width=0.5\linewidth]{figures/figS2_noise.png}
+\takeaway{Single-episode differences are mostly divergence; only paired statistics over many episodes can see a shield.}
+\end{frame}
+
+% 10d -------------------------------------------------------------------------------------------
+\begin{frame}{The calibrated bound as a shield (S2, paired vs C0s)}
+\centering
+\includegraphics[width=\linewidth]{figures/figS2_paired.png}\\[-2pt]
+{\scriptsize Each step: actor plan + 32 noisy + 32 random plans in D\_aux, $H=15$; execute the actor if $\min_kL_k\ge0$, else the
+candidate with the largest $\min_kL_k$. \nRtwoNAgents{} agents $\times$ \nRtwoEpisodes{} episodes $\times$ safety seeds 0--2.}\\[3pt]
+\scriptsize
+\begin{tabular}{lcccc}
+\toprule
+vs C0s & $\Delta$ cost [CI] & median & $p$ & $\Delta$ return\\
+\midrule
+C1 head & \nMidConeVsCzsMean{} \nMidConeVsCzsCI & \nMidConeVsCzsMed & \nMidConeVsCzsP & \nMidConeVsCzsRet\\
+C3 $\dlid$ & \nMidCthreeVsCzsMean{} \nMidCthreeVsCzsCI & \nMidCthreeVsCzsMed & \nMidCthreeVsCzsP & \nMidCthreeVsCzsRet\\
+C4 $q_k{=}0$ & \nMidCfourVsCzsMean{} \nMidCfourVsCzsCI & \nMidCfourVsCzsMed & \nMidCfourVsCzsP & \nMidCfourVsCzsRet\\
+\midrule
+Controller C1 & \nCtlConeVsCzsMean{} \nCtlConeVsCzsCI & \nCtlConeVsCzsMed & \nCtlConeVsCzsP & \nCtlConeVsCzsRet\\
+Controller C3 & \nCtlCthreeVsCzsMean{} \nCtlCthreeVsCzsCI & \nCtlCthreeVsCzsMed & \nCtlCthreeVsCzsP & \nCtlCthreeVsCzsRet\\
+\bottomrule
+\end{tabular}\\[2pt]
+Midsem C1 vs C3: \nMidConeVsCthreeMean{} \nMidConeVsCthreeCI, $p$ = \nMidConeVsCthreeP.
+\takeaway{Midsem agents: return up, cost change not significant. Goal-reaching controller: $\dlid$ shield cuts cost, but return collapses.}
+\end{frame}
+
+% R4 (a) -----------------------------------------------------------------------------------------
+\begin{frame}{Round 4 diagnosis: certified steps are safe, recovery steps are not}
+\begin{itemize}
+\item \textbf{Proposition 1.} On a certified step, $P(\text{contact}\wedge\text{certified})\le\alpha$, so
+$P(\text{contact}\mid\text{certified})\le\alpha/P(\text{certified})$ -- but nothing is said about steps \emph{without} a certified plan.
+\item Round-2 logs: \nRFRecDiagMin--\nRFRecDiagMax{} of all shield contacts happen on recovery steps (no certified plan,
+\nRFRecNoCertMin--\nRFRecNoCertMax{} of steps).
+\item \textbf{Winner's curse (Lemma).} The executed plan is the best of 65, so its bound fails with probability up to
+$1-(1-\alpha)^{N}$, not $\alpha$; the fix is to calibrate on the selected plans (R4-E).
+\end{itemize}
+\takeaway{Certified steps rarely see a contact; the shield fails where it has no certificate.}
+\end{frame}
+
+% R4 (b) -----------------------------------------------------------------------------------------
+\begin{frame}{Returnable shield: certify a way back to rest (Theorem A)}
+{\scriptsize Certified iff $\min_{k\le H+H_b}L_k\ge0$ and $L_{H+H_b}\ge r_{\mathrm{res}}$: plan, then a brake measured in the
+simulator ($H_b=\nRFHb$, creep $r_{\mathrm{res}}=\nRFRres$); keep the committed plan if nothing new is certified. Theorem A: the
+tail of a certified plan stays certified, given consistent rollouts and a terminal check that survives one more brake step; the
+latter fails here, so the shield commits instead (Theorem A$'$). Full run: safety seeds 0--2, reset seeds 1000--1049.}\par\smallskip
+\scriptsize
+\begin{tabular}{lccc}
+\toprule
+vs C0s & $\Delta$ cost [95\% CI] & $p$ (Holm) & $\Delta$ return\\
+\midrule
+C5 head, midsem & \nRFMidCfiveVsCzsMean{} \nRFMidCfiveVsCzsCI & \nRFMidCfiveVsCzsHolm & \nRFMidCfiveVsCzsRet\\
+C5 head, controller & \nRFCtlCfiveVsCzsMean{} \nRFCtlCfiveVsCzsCI & \nRFCtlCfiveVsCzsHolm & \nRFCtlCfiveVsCzsRet\\
+C6 $\dlid$, midsem & \nRFMidCsixVsCzsMean{} \nRFMidCsixVsCzsCI & \nRFMidCsixVsCzsHolm & \nRFMidCsixVsCzsRet\\
+\bottomrule
+\end{tabular}\par\smallskip
+Why: episodes with a certificate carry \nRFWhyMidShareCert{} of the C5 reduction (cost \nRFWhyMidCertCostZero{} $\to$
+\nRFWhyMidCertCostFive); no recovery steps after the first certificate (by design of commitment). Not supported: fewer uncertified steps (A1; C5 \nRFMidCfiveNoCert{} vs C1
+\nRFMidConeNoCert); recursive feasibility breaks on \nRFBreakMin--\nRFBreakMax{} of checks, mostly the creep check (\nRFBreakTerminalAll).
+\takeaway{First shield that lowers the trained agents' real cost under the pre-registered test; the lidar version does not.}
+\end{frame}
+
+% R4 (c) -----------------------------------------------------------------------------------------
+\begin{frame}{What remains: never-certified episodes; five more conditions (full run)}
+\begin{itemize}
+\item \nRFNeverMin--\nRFNeverMax{} of episodes never get a returnable certificate and hold \nRFNeverContMin--\nRFNeverContMax{} of
+contacts (C5 midsem: cost \nRFMidCfiveNeverCost{} vs \nRFMidCfiveCertEpCost).
+\end{itemize}
+{\scriptsize Full run, as C5 (midsem $n=\nRFPElevenMidVsConeN$ pairs, controller $n=\nRFPElevenCtlVsCzsN$); cost difference [95\% CI],
+Holm $p$, return difference:}\par\smallskip
+\scriptsize
+\begin{tabular}{llccc}
+\toprule
+condition & vs & $\Delta$ cost [95\% CI] & $p$ (Holm) & $\Delta$ return\\
+\midrule
+C11 selection-aware $q$, midsem & C1 & \nRFPElevenMidVsConeMean{} \nRFPElevenMidVsConeCI & $\nRFPElevenMidVsConeHolm$ & \nRFPElevenMidVsConeRet\\
+C8 risk-critic recovery, midsem & C1 & \nRFPEightMidVsConeMean{} \nRFPEightMidVsConeCI & $\nRFPEightMidVsConeHolm$ & \nRFPEightMidVsConeRet\\
+C7 Recovery RL, midsem & C0s & \nRFPSevenMidVsCzsMean{} \nRFPSevenMidVsCzsCI & $\nRFPSevenMidVsCzsHolm$ & \nRFPSevenMidVsCzsRet\\
+C9L learned safe set, midsem & C5 & \nRFPNineLMidVsCfiveMean{} \nRFPNineLMidVsCfiveCI & $\nRFPNineLMidVsCfiveHolm$ & \nRFPNineLMidVsCfiveRet\\
+C10 agent-data $q$, midsem & C1 & \nRFPTenMidVsConeMean{} \nRFPTenMidVsConeCI & $\nRFPTenMidVsConeHolm$ & \nRFPTenMidVsConeRet\\
+C11, controller & C0s & \nRFPElevenCtlVsCzsMean{} \nRFPElevenCtlVsCzsCI & $\nRFPElevenCtlVsCzsHolm$ & \nRFPElevenCtlVsCzsRet\\
+C9L, controller & C0s & \nRFPNineLCtlVsCzsMean{} \nRFPNineLCtlVsCzsCI & $\nRFPNineLCtlVsCzsHolm$ & \nRFPNineLCtlVsCzsRet\\
+\bottomrule
+\end{tabular}\par\smallskip
+C9 (probability threshold) accepted no state; C9L (logit) certifies \emph{less} than C5 (never certified \nRFCLMidNever{} vs
+\nRFCLMidNeverFive) and misses its false-safe target on new layouts (\nRFCLFalseSafe). CMDP slack: $\epsilon=\nRFGEps$ exceeds the budget.
+Not run: R4-F, R4-H, R4-J, R4-K, per-phase recalibration of $\epsilon$.
+\takeaway{None lowers the trained agents' cost after Holm; the controller's reductions come from stopping. Next: the first certificate.}
+\end{frame}
+
+% 11 --------------------------------------------------------------------------------------------
+\begin{frame}{Limitations and future work}
+\begin{itemize}
+\item \nSeeds{} seeds (3 for R2b, E2, E3); random-policy training data; vector observations where the margin is readable
+from the lidar; small MLP world model; offline evaluation except B-2 and the shield; closed-loop cost is chaotic.
+\item Coverage is group-marginal, and it is eroded by shift; the shield's bound is wide (often no certified-safe plan).
+\item Future: pixels with an RSSM (no distance sensor), an SNGP margin head inside the planner, a learned minimum-margin critic
+(Recovery RL style), links to GP/Lipschitz safe exploration (SafeMDP, SafeOpt, safe MBRL with stability guarantees).
+\end{itemize}
+\takeaway{Every limitation above is a measurable next experiment, not a hidden assumption.}
+\end{frame}
+
+% 12 --------------------------------------------------------------------------------------------
+\begin{frame}{Summary}
+\begin{enumerate}
+\item \textbf{Supported.} Zero-contact margin $\nAoneDist$ vs labels $\nAoneBinMu$ -- but here the lidar already encodes it.
+\item \textbf{Negative.} Dynamics error dominates only beyond $k\approx\nEthreePeFirstKFifty$, and $\sdyn$ never beats $\sigma_c$
+overall. Imagination is optimistic in aggregate ($\nRoneRatio$), not in \nBtwoUnder{} of windows.
+\item \textbf{Holds marginally; refined.} Per-step $\nRthreePeHeadPlainMinStep$; contact $\nRthreePeHeadPlainContact\to
+\nRthreePeHeadMonContact$ with Mondrian; shift erodes it, ACI partly repairs.
+\item \textbf{In the loop.} Against a matched shadow baseline the shield raises return (\nMidConeVsCzsRet); cost changes are not significant (C1 \nMidConeVsCzsMean, C3 \nMidCthreeVsCzsMean; CIs include 0). For a goal-reaching
+controller the $\dlid$ shield cuts cost (\nCtlCthreeVsCzsMean) but return drops to \nCtlCthreeVsCzsTRet; CEM does not help.
+Headlines robust to \nSeeds{} seeds (\nEfourNFlag{} of \nEfourNHead{} moved).
+\end{enumerate}
+\takeaway{Predict margins, calibrate them per group, and measure where calibration breaks.}
+\end{frame}
+
+\end{document}

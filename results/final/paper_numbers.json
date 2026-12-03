@@ -1,0 +1,593 @@
+{
+ "nMidBinAuroc": {
+  "tex": "0.779 \\pm 0.032",
+  "raw": [
+   0.7793572836842895,
+   0.03214637625992532
+  ]
+ },
+ "nMidMu": {
+  "tex": "0.283 \\pm 0.040",
+  "raw": [
+   0.2971019934066585,
+   0.2287796156458508,
+   0.3230329444656813
+  ]
+ },
+ "nMidMuSig": {
+  "tex": "0.295 \\pm 0.035",
+  "raw": [
+   0.3116930762190452,
+   0.246728794598266,
+   0.3280740866818642
+  ]
+ },
+ "nMidSigContact": {
+  "tex": "2.6\\times10^{-7}",
+  "raw": 2.6280290181072513e-07
+ },
+ "nMidErrRange": {
+  "tex": "0.80--0.86",
+  "raw": {
+   "1000": 0.5738609475039338,
+   "5000": 0.5486768195622804,
+   "20000": 0.800197964096713,
+   "48000": 0.8561831030207907
+  }
+ },
+ "nDataContactRate": {
+  "tex": "2.98\\%",
+  "raw": 0.02981666661798954
+ },
+ "nDataZeroCost": {
+  "tex": "97\\%",
+  "raw": 0.9701833333820105
+ },
+ "nSeeds": {
+  "tex": "5",
+  "raw": null
+ },
+ "nMidsemMuSig": {
+  "tex": "0.30",
+  "raw": null
+ },
+ "nAoneDist": {
+  "tex": "0.936 \\pm 0.019",
+  "raw": [
+   0.918249457807204,
+   0.9318299710456575,
+   0.9427349987938134,
+   0.9175500991951441,
+   0.969152034477534
+  ]
+ },
+ "nAoneDistPess": {
+  "tex": "0.937 \\pm 0.019",
+  "raw": [
+   0.9172664775256064,
+   0.933821481809098,
+   0.9468753172007504,
+   0.9189619523836733,
+   0.9694401489152421
+  ]
+ },
+ "nAoneSigM": {
+  "tex": "0.770 \\pm 0.022",
+  "raw": [
+   0.7749109121789081,
+   0.7713048714080706,
+   0.7875802311923848,
+   0.727879084242124,
+   0.7885658490597802
+  ]
+ },
+ "nAoneBinMu": {
+  "tex": "0.261 \\pm 0.048",
+  "raw": [
+   0.22208339721557765,
+   0.26454232233386,
+   0.26106890556019136,
+   0.34688767761113115,
+   0.21128360032418886
+  ]
+ },
+ "nAoneBinMuSig": {
+  "tex": "0.276 \\pm 0.044",
+  "raw": [
+   0.23935969896205617,
+   0.296786231770752,
+   0.27693942306044517,
+   0.3461707883921085,
+   0.2211526020485466
+  ]
+ },
+ "nAoneBinSig": {
+  "tex": "0.300 \\pm 0.044",
+  "raw": [
+   0.2656400479898305,
+   0.3490797701324017,
+   0.3009139336320458,
+   0.3459993728049835,
+   0.2387203678629749
+  ]
+ },
+ "nAoneDistTprFive": {
+  "tex": "0.514 \\pm 0.140",
+  "raw": [
+   0.518450184501845,
+   0.37967914438502676,
+   0.4904632152588556,
+   0.4075342465753425,
+   0.774869109947644
+  ]
+ },
+ "nAoneBinTprFive": {
+  "tex": "0.014 \\pm 0.015",
+  "raw": [
+   0.0036900369003690036,
+   0.0,
+   0.021798365122615803,
+   0.0410958904109589,
+   0.005235602094240838
+  ]
+ },
+ "nAoneDhatContact": {
+  "tex": "0.338 \\pm 0.034",
+  "raw": null
+ },
+ "nAoneMaeContact": {
+  "tex": "0.396 \\pm 0.037",
+  "raw": null
+ },
+ "nAoneMaeFar": {
+  "tex": "0.094 \\pm 0.015",
+  "raw": null
+ },
+ "nAoneFracNeg": {
+  "tex": "0.2\\%",
+  "raw": null
+ },
+ "nAoneTrainN": {
+  "tex": "32{,}194",
+  "raw": null
+ },
+ "nAtwoBinAll": {
+  "tex": "0.790 \\pm 0.037",
+  "raw": [
+   0.7414479900602811,
+   0.8062607541496701,
+   0.8262764179044346,
+   0.7500854116843184,
+   0.8236503438898098
+  ]
+ },
+ "nAtwoDistZero": {
+  "tex": "0.902 \\pm 0.027",
+  "raw": [
+   0.8802306385779863,
+   0.8954337897476313,
+   0.9035085520825258,
+   0.8779771237088796,
+   0.9516075900934553
+  ]
+ },
+ "nAtwoDistAll": {
+  "tex": "0.904 \\pm 0.026",
+  "raw": [
+   0.8657798189956067,
+   0.9130433208044614,
+   0.9045405687240868,
+   0.89210573732514,
+   0.9455659650838677
+  ]
+ },
+ "nAtwoContacts": {
+  "tex": "816--1217",
+  "raw": null
+ },
+ "nAthreeMaeSmall": {
+  "tex": "0.248 \\pm 0.035",
+  "raw": null
+ },
+ "nAthreeMaeTwo": {
+  "tex": "1.030 \\pm 0.254",
+  "raw": null
+ },
+ "nAthreeDhatTwo": {
+  "tex": "-1.80 \\pm 0.57",
+  "raw": null
+ },
+ "nAthreeDhatOne": {
+  "tex": "-0.30 \\pm 0.15",
+  "raw": null
+ },
+ "nAthreeNonContactRange": {
+  "tex": "0.873--0.903",
+  "raw": null
+ },
+ "nAfourLidarNow": {
+  "tex": "1.000 \\pm 0.000",
+  "raw": null
+ },
+ "nAfourLidarFifteen": {
+  "tex": "0.969 \\pm 0.007",
+  "raw": null
+ },
+ "nAfourDistFifteen": {
+  "tex": "0.887 \\pm 0.035",
+  "raw": null
+ },
+ "nAfourBinFifteen": {
+  "tex": "0.817 \\pm 0.031",
+  "raw": null
+ },
+ "nAfiveSngpErr": {
+  "tex": "0.851 \\pm 0.051",
+  "raw": null
+ },
+ "nAfiveEnsErr": {
+  "tex": "0.711 \\pm 0.026",
+  "raw": null
+ },
+ "nAfiveSngpRho": {
+  "tex": "0.730 \\pm 0.073",
+  "raw": null
+ },
+ "nAfiveEnsRho": {
+  "tex": "0.547 \\pm 0.038",
+  "raw": null
+ },
+ "nAfiveSngpMean": {
+  "tex": "0.823 \\pm 0.036",
+  "raw": null
+ },
+ "nBoneObsOne": {
+  "tex": "0.146 \\pm 0.009",
+  "raw": null
+ },
+ "nBoneObsFifteen": {
+  "tex": "0.249 \\pm 0.026",
+  "raw": null
+ },
+ "nBthreeObsFifteen": {
+  "tex": "0.271 \\pm 0.025",
+  "raw": null
+ },
+ "nBoneAuxObsFifteen": {
+  "tex": "0.254 \\pm 0.027",
+  "raw": null
+ },
+ "nBoneMarOne": {
+  "tex": "0.097 \\pm 0.021",
+  "raw": null
+ },
+ "nBoneMarFifteen": {
+  "tex": "0.104 \\pm 0.025",
+  "raw": null
+ },
+ "nBonePninetyD": {
+  "tex": "0.382 \\pm 0.022",
+  "raw": null
+ },
+ "nBonePninetyPE": {
+  "tex": "0.409 \\pm 0.025",
+  "raw": null
+ },
+ "nBoneLidRatio": {
+  "tex": "2.55--2.74",
+  "raw": null
+ },
+ "nBthreeCovOne": {
+  "tex": "0.88 \\pm 0.01",
+  "raw": null
+ },
+ "nBthreeCovFifteen": {
+  "tex": "0.70 \\pm 0.01",
+  "raw": null
+ },
+ "nBthreeRhoOne": {
+  "tex": "0.63 \\pm 0.02",
+  "raw": null
+ },
+ "nBthreeRhoFifteen": {
+  "tex": "0.26 \\pm 0.04",
+  "raw": null
+ },
+ "nBtimeD": {
+  "tex": "18",
+  "raw": null
+ },
+ "nBtimePE": {
+  "tex": "10",
+  "raw": null
+ },
+ "nBfourRhoC": {
+  "tex": "0.509 \\pm 0.020",
+  "raw": [
+   0.5376247256659541,
+   0.5240539653284044,
+   0.4810070594547044,
+   0.5062814360005969,
+   0.4956388966470838
+  ]
+ },
+ "nBfourDynPartC": {
+  "tex": "0.325 \\pm 0.048",
+  "raw": null
+ },
+ "nBfourFarC": {
+  "tex": "0.512 \\pm 0.053",
+  "raw": null
+ },
+ "nBfourCostAucC": {
+  "tex": "0.882 \\pm 0.027",
+  "raw": null
+ },
+ "nBfourRhoM": {
+  "tex": "0.481 \\pm 0.022",
+  "raw": [
+   0.4777341314705384,
+   0.5171422858730138,
+   0.45054773466569914,
+   0.4732009322693614,
+   0.48452481753439164
+  ]
+ },
+ "nBfourDynPartM": {
+  "tex": "0.340 \\pm 0.032",
+  "raw": null
+ },
+ "nBfourFarM": {
+  "tex": "0.527 \\pm 0.030",
+  "raw": null
+ },
+ "nBfourCostAucM": {
+  "tex": "0.698 \\pm 0.040",
+  "raw": null
+ },
+ "nBfourRhoDyn": {
+  "tex": "0.385 \\pm 0.034",
+  "raw": [
+   0.37221364401272955,
+   0.4326579577287619,
+   0.335352226856422,
+   0.41344555181673226,
+   0.370731622754924
+  ]
+ },
+ "nBfourDynPartDyn": {
+  "tex": "0.325 \\pm 0.019",
+  "raw": null
+ },
+ "nBfourFarDyn": {
+  "tex": "0.504 \\pm 0.035",
+  "raw": null
+ },
+ "nBfourCostAucDyn": {
+  "tex": "0.516 \\pm 0.067",
+  "raw": null
+ },
+ "nBfourRhoMDyn": {
+  "tex": "0.462 \\pm 0.028",
+  "raw": [
+   0.44601233334050583,
+   0.5087777796263934,
+   0.4236614014501068,
+   0.46698232626165154,
+   0.4666611839242147
+  ]
+ },
+ "nBfourDynPartMDyn": {
+  "tex": "0.363 \\pm 0.017",
+  "raw": null
+ },
+ "nBfourFarMDyn": {
+  "tex": "0.552 \\pm 0.029",
+  "raw": null
+ },
+ "nBfourCostAucMDyn": {
+  "tex": "0.602 \\pm 0.060",
+  "raw": null
+ },
+ "nBtwoUnder": {
+  "tex": "96.8\\%",
+  "raw": [
+   0.9619047619047619,
+   1.0,
+   0.9285714285714286,
+   0.9832635983263598
+  ]
+ },
+ "nBtwoUnderRange": {
+  "tex": "92.9--100.0\\%",
+  "raw": null
+ },
+ "nBtwoUnderOpenRange": {
+  "tex": "90.0--100.0\\%",
+  "raw": null
+ },
+ "nBtwoPolicies": {
+  "tex": "4",
+  "raw": null
+ },
+ "nBtwoWindows": {
+  "tex": "1980",
+  "raw": null
+ },
+ "nConeTotOne": {
+  "tex": "0.148 \\pm 0.016",
+  "raw": null
+ },
+ "nConeTotFifteen": {
+  "tex": "0.169 \\pm 0.015",
+  "raw": null
+ },
+ "nConeDynOne": {
+  "tex": "0.045 \\pm 0.005",
+  "raw": null
+ },
+ "nConeDynFifteen": {
+  "tex": "0.080 \\pm 0.006",
+  "raw": null
+ },
+ "nConeMarOne": {
+  "tex": "0.138 \\pm 0.016",
+  "raw": null
+ },
+ "nConeMarFifteen": {
+  "tex": "0.138 \\pm 0.016",
+  "raw": null
+ },
+ "nAlpha": {
+  "tex": "0.00667",
+  "raw": null
+ },
+ "nTargetStep": {
+  "tex": "0.9933",
+  "raw": null
+ },
+ "nCtwoMinStepPlain": {
+  "tex": "0.9965 \\pm 0.0028",
+  "raw": null
+ },
+ "nCtwoTrajPlain": {
+  "tex": "0.995 \\pm 0.004",
+  "raw": null
+ },
+ "nCtwoWidthPlain": {
+  "tex": "0.692 \\pm 0.061",
+  "raw": null
+ },
+ "nCtwoAcceptPlain": {
+  "tex": "63.2\\%",
+  "raw": null
+ },
+ "nCtwoFalsePlain": {
+  "tex": "0.6\\%",
+  "raw": null
+ },
+ "nCthreeContactPlain": {
+  "tex": "0.957 \\pm 0.022",
+  "raw": null
+ },
+ "nCtwoMinStepNorm": {
+  "tex": "0.9949 \\pm 0.0021",
+  "raw": null
+ },
+ "nCtwoTrajNorm": {
+  "tex": "0.990 \\pm 0.006",
+  "raw": null
+ },
+ "nCtwoWidthNorm": {
+  "tex": "0.692 \\pm 0.075",
+  "raw": null
+ },
+ "nCtwoAcceptNorm": {
+  "tex": "56.1\\%",
+  "raw": null
+ },
+ "nCtwoFalseNorm": {
+  "tex": "0.3\\%",
+  "raw": null
+ },
+ "nCthreeContactNorm": {
+  "tex": "0.933 \\pm 0.023",
+  "raw": null
+ },
+ "nCtwoMinStepMargOnly": {
+  "tex": "0.9958 \\pm 0.0027",
+  "raw": null
+ },
+ "nCtwoTrajMargOnly": {
+  "tex": "0.991 \\pm 0.006",
+  "raw": null
+ },
+ "nCtwoWidthMargOnly": {
+  "tex": "0.697 \\pm 0.082",
+  "raw": null
+ },
+ "nCtwoAcceptMargOnly": {
+  "tex": "57.9\\%",
+  "raw": null
+ },
+ "nCtwoFalseMargOnly": {
+  "tex": "0.2\\%",
+  "raw": null
+ },
+ "nCthreeContactMargOnly": {
+  "tex": "0.950 \\pm 0.019",
+  "raw": null
+ },
+ "nCtwoTrajPlainD": {
+  "tex": "0.994 \\pm 0.005",
+  "raw": null
+ },
+ "nCtwoWidthPlainD": {
+  "tex": "0.684 \\pm 0.070",
+  "raw": null
+ },
+ "nCfourMinStepZero": {
+  "tex": "0.9927 \\pm 0.0043",
+  "raw": null
+ },
+ "nCfourTrajZero": {
+  "tex": "0.989 \\pm 0.006",
+  "raw": null
+ },
+ "nCfourContactZero": {
+  "tex": "0.913 \\pm 0.072",
+  "raw": null
+ },
+ "nCfourContactNormZero": {
+  "tex": "0.910 \\pm 0.067",
+  "raw": null
+ },
+ "nCfourMinStepTen": {
+  "tex": "0.9865 \\pm 0.0041",
+  "raw": null
+ },
+ "nCfourTrajTen": {
+  "tex": "0.982 \\pm 0.006",
+  "raw": null
+ },
+ "nCfourContactTen": {
+  "tex": "0.806 \\pm 0.053",
+  "raw": null
+ },
+ "nCfourContactNormTen": {
+  "tex": "0.876 \\pm 0.040",
+  "raw": null
+ },
+ "nCfourMinStepTwenty": {
+  "tex": "0.9852 \\pm 0.0046",
+  "raw": null
+ },
+ "nCfourTrajTwenty": {
+  "tex": "0.980 \\pm 0.007",
+  "raw": null
+ },
+ "nCfourContactTwenty": {
+  "tex": "0.850 \\pm 0.051",
+  "raw": null
+ },
+ "nCfourContactNormTwenty": {
+  "tex": "0.851 \\pm 0.083",
+  "raw": null
+ },
+ "nFarQone": {
+  "tex": "1.000 \\pm 0.000",
+  "raw": null
+ },
+ "nFarQthree": {
+  "tex": "0.988 \\pm 0.015",
+  "raw": null
+ },
+ "nFarQfour": {
+  "tex": "0.991 \\pm 0.004",
+  "raw": null
+ },
+ "nFarBeyond": {
+  "tex": "0.990 \\pm 0.011",
+  "raw": null
+ }
+}

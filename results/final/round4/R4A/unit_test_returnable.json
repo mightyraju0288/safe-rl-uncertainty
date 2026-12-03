@@ -1,0 +1,37 @@
+{
+ "brake_numpy_torch_equal": true,
+ "mono_quantiles": true,
+ "toy": {
+  "first_certified": 0,
+  "recovery_after_first": 0,
+  "rf_checks": 299,
+  "rf_kept": 299,
+  "rf_classes": {
+   "kept": 299
+  },
+  "min_true_margin": 19.77227783203125,
+  "steps_overridden": 276,
+  "creep_after_H_b": 0.1760185905333334,
+  "r_res": 0.2,
+  "kinds": {
+   "actor": 24,
+   "brake": 276
+  }
+ },
+ "toy_checks": {
+  "first_is_0": true,
+  "no_recovery": true,
+  "rf_no_model_shift": true,
+  "min_margin_small": true,
+  "margin_nonneg": true,
+  "actor_overridden": true,
+  "creep_le_r_res": true
+ },
+ "negative_control": {
+  "recovery_steps": 281,
+  "min_true_margin": -532.0000610351562
+ },
+ "negative_control_fails_as_expected": true,
+ "failures": [],
+ "passed": true
+}

@@ -1,0 +1,18 @@
+[A seed 0] train layouts 36, test layouts 12
+   trained A1 distance (d>0.25)         n= 32194  contacts=    0  45s
+   trained A1 binary (d>0.25)           n= 32194  contacts=    0  50s
+   A-1 AUROC  -d_hat 0.918 | binary mu 0.222 | binary mu+sigma 0.239
+   trained binary (all, with contacts)  n= 36000  contacts=  816  44s
+   trained distance (all, with contacts) n= 36000  contacts=  816  42s
+   A-2 AUROC binary(1k contacts) 0.741 | distance(0 contacts) 0.880 | A-4 lidar 1.000
+   trained A3 gap 0.25 (cap 4)          n= 32194  contacts=    0  41s
+   A-3 gap 0.25: AUROC contact vs familiar 0.910, MAE in gap 0.284
+   trained A3 gap 0.5 (cap 4)           n= 27042  contacts=    0  43s
+   A-3 gap 0.5: AUROC contact vs familiar 0.966, MAE in gap 0.234
+   trained A3 gap 1 (cap 4)             n= 19904  contacts=    0  43s
+   A-3 gap 1: AUROC contact vs familiar 1.000, MAE in gap 0.437
+   trained A3 gap 2 (cap 4)             n= 10411  contacts=    0  45s
+   A-3 gap 2: AUROC contact vs familiar 1.000, MAE in gap 1.198
+   trained A5 SNGP head  41s
+   A-5 sigma->error AUROC ensemble 0.689 | SNGP 0.898
+[A seed 0] saved -> results\final\round4\regression\after_r4_more_code\partA_seed0.json (heads not saved)

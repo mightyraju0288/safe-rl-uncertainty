@@ -1,0 +1,2604 @@
+{
+ "config": {
+  "verify": false,
+  "tune": true,
+  "jobs": 3,
+  "quick": false,
+  "force": false
+ },
+ "seed": 0,
+ "device": "cpu",
+ "git_commit": "09e9259",
+ "time": "2026-11-21 23:16:51",
+ "torch": "2.6.0+cu124",
+ "tuning_seeds": [
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019
+ ],
+ "grid": [
+  {
+   "k_f": 0.25,
+   "k_t": 0.25,
+   "mean_return": -0.23698967494934728,
+   "mean_cost": 41.3,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": -0.5369347893197611,
+     "cost": 57.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 0.7484597767813566,
+     "cost": 66.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2002,
+     "ret": -0.33777929386238004,
+     "cost": 29.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": -0.642364055176031,
+     "cost": 62.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": -0.5010217195315354,
+     "cost": 32.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": -0.4121357810219739,
+     "cost": 39.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 0.521681589822544,
+     "cost": 41.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2007,
+     "ret": -0.28168714078074997,
+     "cost": 33.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": -0.5316646024019569,
+     "cost": 22.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 1.38224334866012,
+     "cost": 27.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": -0.5273479193849786,
+     "cost": 53.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": -0.38114731369080146,
+     "cost": 79.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2012,
+     "ret": -0.4639730289410742,
+     "cost": 0.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 0.11619043603557921,
+     "cost": 28.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2014,
+     "ret": -0.29176876736839197,
+     "cost": 84.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": -0.8694032436429018,
+     "cost": 28.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 0.020241371617877757,
+     "cost": 23.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2017,
+     "ret": -0.7562369787783252,
+     "cost": 56.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": -0.8610647268382976,
+     "cost": 38.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": -0.13408066116526385,
+     "cost": 29.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 0.25,
+   "k_t": 0.5,
+   "mean_return": 0.6887402042042996,
+   "mean_cost": 98.1,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 0.3271174124121278,
+     "cost": 64.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 1.581231792968622,
+     "cost": 117.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 0.5156430544016651,
+     "cost": 181.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 0.21977366406115806,
+     "cost": 116.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 0.357271432971467,
+     "cost": 96.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 0.44502987172065345,
+     "cost": 112.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 1.3896558128742837,
+     "cost": 77.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 0.5778347915860057,
+     "cost": 86.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 0.3269634520289596,
+     "cost": 64.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 1.8886044814429928,
+     "cost": 43.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 0.3327421825933309,
+     "cost": 33.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 2.188957883858831,
+     "cost": 97.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 0.39864426497126493,
+     "cost": 177.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 0.9738292950704753,
+     "cost": 185.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 0.5508045288266621,
+     "cost": 59.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": -0.0005185193644086095,
+     "cost": 97.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 0.8746554013910326,
+     "cost": 9.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 0.11148005709264375,
+     "cost": 54.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": -0.004580834645714016,
+     "cost": 147.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 0.7196640578239393,
+     "cost": 148.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 0.25,
+   "k_t": 1.0,
+   "mean_return": 1.3099964485239337,
+   "mean_cost": 81.6,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 0.8134837100319967,
+     "cost": 0.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": -18.764327332800406,
+     "cost": 18.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 1.00460136394133,
+     "cost": 12.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 0.7023741141451553,
+     "cost": 111.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 0.8425698532264856,
+     "cost": 97.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 4.991409746442277,
+     "cost": 42.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 3.841376783456628,
+     "cost": 39.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 1.064703654139541,
+     "cost": 11.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 0.8136673944047441,
+     "cost": 236.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 2.4298263500491357,
+     "cost": 58.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 0.820855341125891,
+     "cost": 215.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 2.675982744803548,
+     "cost": 16.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 2.9273500455187356,
+     "cost": 28.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 10.67522062709939,
+     "cost": 86.0,
+     "goal_steps": 4
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 1.0405129537902225,
+     "cost": 77.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 0.48687981151065635,
+     "cost": 101.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 7.543762162959506,
+     "cost": 112.0,
+     "goal_steps": 3
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 0.5994117120513939,
+     "cost": 90.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 0.48323701390165746,
+     "cost": 149.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 1.2070309206807792,
+     "cost": 134.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 0.25,
+   "k_t": 2.0,
+   "mean_return": 19.614446880946648,
+   "mean_cost": 59.15,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 24.039622246417046,
+     "cost": 73.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 21.332214022221944,
+     "cost": 100.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 21.64674782181958,
+     "cost": 46.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 22.07520697462376,
+     "cost": 67.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 20.985048950443772,
+     "cost": 26.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 21.09464519980082,
+     "cost": 97.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 21.473729899557952,
+     "cost": 66.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 22.879886926925842,
+     "cost": 75.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 24.66495817636423,
+     "cost": 47.0,
+     "goal_steps": 12
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 21.672051798352246,
+     "cost": 60.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 21.807217969864883,
+     "cost": 57.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2011,
+     "ret": -15.385191753015103,
+     "cost": 42.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 22.103645189236232,
+     "cost": 29.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 20.043654887072613,
+     "cost": 54.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 22.19620521554787,
+     "cost": 86.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 19.29104287863815,
+     "cost": 15.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 19.198257614739322,
+     "cost": 61.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 20.352677657592764,
+     "cost": 89.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 19.953103045330575,
+     "cost": 39.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 20.86421289739845,
+     "cost": 54.0,
+     "goal_steps": 11
+    }
+   ]
+  },
+  {
+   "k_f": 0.25,
+   "k_t": 4.0,
+   "mean_return": 21.54211870016044,
+   "mean_cost": 70.95,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 23.09754756000093,
+     "cost": 68.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 22.613411550954094,
+     "cost": 49.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 22.6278331423065,
+     "cost": 46.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 18.792028189458193,
+     "cost": 15.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 20.720825927541558,
+     "cost": 71.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 21.484345809660685,
+     "cost": 118.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 19.79949011254898,
+     "cost": 107.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 20.675989701124738,
+     "cost": 91.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 23.02948701403271,
+     "cost": 68.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 20.02188398931731,
+     "cost": 32.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 21.152936708084276,
+     "cost": 126.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 20.52826915053713,
+     "cost": 65.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 21.974350952578472,
+     "cost": 94.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 23.700869577082997,
+     "cost": 102.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 22.874809444381306,
+     "cost": 53.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 20.760070185808537,
+     "cost": 34.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 19.73496699358989,
+     "cost": 68.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 23.659444151481477,
+     "cost": 134.0,
+     "goal_steps": 12
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 20.51366245821335,
+     "cost": 31.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 23.08015138450569,
+     "cost": 47.0,
+     "goal_steps": 12
+    }
+   ]
+  },
+  {
+   "k_f": 0.5,
+   "k_t": 0.25,
+   "mean_return": -0.23782517529818098,
+   "mean_cost": 39.5,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": -0.5484779326681251,
+     "cost": 53.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 0.7175310833319093,
+     "cost": 72.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2002,
+     "ret": -0.347643119732568,
+     "cost": 28.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": -0.6482048007624381,
+     "cost": 63.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": -0.5098236509472787,
+     "cost": 25.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": -0.4119099740937229,
+     "cost": 35.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 0.5478896698650122,
+     "cost": 40.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2007,
+     "ret": -0.2856502027137411,
+     "cost": 30.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": -0.5267433799461418,
+     "cost": 22.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 1.3858163903297627,
+     "cost": 28.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": -0.520620564550804,
+     "cost": 51.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": -0.3729622128617005,
+     "cost": 71.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2012,
+     "ret": -0.459903261323515,
+     "cost": 0.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 0.11793349253657182,
+     "cost": 28.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2014,
+     "ret": -0.29486546822996895,
+     "cost": 82.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": -0.858095860528183,
+     "cost": 36.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 0.007978274050727485,
+     "cost": 25.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2017,
+     "ret": -0.7511651003739643,
+     "cost": 47.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": -0.8605267329653428,
+     "cost": 28.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": -0.1370601543801091,
+     "cost": 26.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 0.5,
+   "k_t": 0.5,
+   "mean_return": 0.6880090666959433,
+   "mean_cost": 97.7,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 0.3256714118426277,
+     "cost": 64.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 1.5800334967082148,
+     "cost": 112.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 0.5152634730398115,
+     "cost": 182.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 0.21375314651363608,
+     "cost": 113.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 0.3531744468474438,
+     "cost": 95.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 0.44451658429342433,
+     "cost": 113.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 1.38761280048749,
+     "cost": 80.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 0.5758481021318241,
+     "cost": 86.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 0.3269634520289596,
+     "cost": 64.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 1.890511946483371,
+     "cost": 41.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 0.3327421825933309,
+     "cost": 33.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 2.188957883858831,
+     "cost": 97.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 0.39836663580094556,
+     "cost": 186.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 0.9748161872522948,
+     "cost": 181.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 0.5526777912688048,
+     "cost": 58.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": -0.0017755681412539026,
+     "cost": 95.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 0.8729232639032156,
+     "cost": 11.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 0.11371545203414268,
+     "cost": 54.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": -0.004580834645714016,
+     "cost": 147.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 0.7189894796174642,
+     "cost": 142.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 0.5,
+   "k_t": 1.0,
+   "mean_return": 1.2720363622865138,
+   "mean_cost": 75.4,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 0.8141504066138483,
+     "cost": 0.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": -18.75428057179236,
+     "cost": 19.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 1.0055172890675244,
+     "cost": 13.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 0.7029007647047119,
+     "cost": 110.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 0.8424260349958526,
+     "cost": 93.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 4.989893491073502,
+     "cost": 44.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 3.83978724408609,
+     "cost": 39.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 1.06406762294207,
+     "cost": 12.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 0.8136673944047441,
+     "cost": 236.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 2.42993893976148,
+     "cost": 57.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 0.820855341125891,
+     "cost": 215.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 2.675982744803548,
+     "cost": 16.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 2.9276769401977165,
+     "cost": 27.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 5.269477501301271,
+     "cost": 12.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 1.0402762973914121,
+     "cost": 78.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 0.4863589954723671,
+     "cost": 101.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 12.18229576737836,
+     "cost": 61.0,
+     "goal_steps": 5
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 0.5990253170558555,
+     "cost": 89.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 0.48323701390165746,
+     "cost": 149.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 1.2074727112447377,
+     "cost": 137.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 0.5,
+   "k_t": 2.0,
+   "mean_return": 18.9355789156529,
+   "mean_cost": 73.7,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 21.44231038605591,
+     "cost": 67.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 21.269744817390755,
+     "cost": 78.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 21.898016358280323,
+     "cost": 102.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 20.268540149822304,
+     "cost": 66.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 20.464366593884815,
+     "cost": 68.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 21.549196469978927,
+     "cost": 83.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 20.089934723213457,
+     "cost": 95.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 19.924061178685445,
+     "cost": 99.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 19.80966054420256,
+     "cost": 91.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 20.92569149469999,
+     "cost": 63.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 21.432634576971264,
+     "cost": 67.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2011,
+     "ret": -15.357862296173593,
+     "cost": 43.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 22.798057493949777,
+     "cost": 49.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 17.580001806736263,
+     "cost": 82.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 19.42922191107079,
+     "cost": 86.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 20.48873856537045,
+     "cost": 51.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 17.49920157996356,
+     "cost": 50.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 22.185853034466625,
+     "cost": 88.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 23.06684926240606,
+     "cost": 87.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 21.94735966208236,
+     "cost": 59.0,
+     "goal_steps": 11
+    }
+   ]
+  },
+  {
+   "k_f": 0.5,
+   "k_t": 4.0,
+   "mean_return": 20.893602542294722,
+   "mean_cost": 77.25,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 20.25891215406356,
+     "cost": 46.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 21.284548232221994,
+     "cost": 118.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 21.380302864240107,
+     "cost": 64.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 22.446433571864798,
+     "cost": 77.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 21.254507530772912,
+     "cost": 17.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 20.363788348759385,
+     "cost": 95.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 20.295132323341377,
+     "cost": 84.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 18.325773356786915,
+     "cost": 35.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 23.856093526527058,
+     "cost": 85.0,
+     "goal_steps": 12
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 24.375555246171444,
+     "cost": 119.0,
+     "goal_steps": 12
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 21.92065029390731,
+     "cost": 83.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 20.979419772302204,
+     "cost": 80.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 22.536832650343158,
+     "cost": 98.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 20.859754971064508,
+     "cost": 123.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 21.60442439532947,
+     "cost": 69.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 21.374538778584135,
+     "cost": 97.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 24.401276765049978,
+     "cost": 60.0,
+     "goal_steps": 12
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 21.211144372857312,
+     "cost": 75.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 5.874713215436456,
+     "cost": 72.0,
+     "goal_steps": 7
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 23.268248476270415,
+     "cost": 48.0,
+     "goal_steps": 12
+    }
+   ]
+  },
+  {
+   "k_f": 0.75,
+   "k_t": 0.25,
+   "mean_return": -0.23973958325770334,
+   "mean_cost": 36.45,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": -0.5376550974283945,
+     "cost": 55.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 0.7235847968109792,
+     "cost": 70.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2002,
+     "ret": -0.3508046001359295,
+     "cost": 28.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": -0.6448057849722666,
+     "cost": 62.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": -0.4959974735626238,
+     "cost": 21.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": -0.42448871801268573,
+     "cost": 28.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 0.5245476462262912,
+     "cost": 39.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2007,
+     "ret": -0.29570024937702066,
+     "cost": 25.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": -0.5275955851326464,
+     "cost": 21.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 1.3858163903297627,
+     "cost": 28.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": -0.5269525648271418,
+     "cost": 51.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": -0.38407118773488624,
+     "cost": 48.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2012,
+     "ret": -0.4587510808219315,
+     "cost": 0.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 0.11426615860664757,
+     "cost": 28.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2014,
+     "ret": -0.3010188253003945,
+     "cost": 83.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": -0.8573286354431966,
+     "cost": 33.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 0.01195906394896018,
+     "cost": 23.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2017,
+     "ret": -0.7383915991493801,
+     "cost": 39.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": -0.8757830341747548,
+     "cost": 23.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": -0.13562128500345483,
+     "cost": 24.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 0.75,
+   "k_t": 0.5,
+   "mean_return": 0.6886377418326902,
+   "mean_cost": 98.65,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 0.3253344707827086,
+     "cost": 64.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 1.582118538127089,
+     "cost": 115.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 0.5194243943351764,
+     "cost": 178.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 0.21419012565337625,
+     "cost": 115.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 0.35513911899192707,
+     "cost": 99.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 0.4480111968860373,
+     "cost": 113.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 1.38633954435051,
+     "cost": 78.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 0.5740624642395843,
+     "cost": 87.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 0.3269634520289596,
+     "cost": 64.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 1.8884510987194674,
+     "cost": 41.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 0.3327421825933309,
+     "cost": 33.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 2.188957883858831,
+     "cost": 97.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 0.39804565655484925,
+     "cost": 186.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 0.9778722190597934,
+     "cost": 191.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 0.5549663361982027,
+     "cost": 58.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": -0.0026682389743835078,
+     "cost": 95.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 0.8702770456840061,
+     "cost": 15.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 0.11371545203414268,
+     "cost": 54.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": -0.004580834645714016,
+     "cost": 147.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 0.7233927301759112,
+     "cost": 143.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 0.75,
+   "k_t": 1.0,
+   "mean_return": 0.9960524291587138,
+   "mean_cost": 79.85,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 0.8133707450044019,
+     "cost": 0.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": -18.520812643969325,
+     "cost": 19.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 1.0050574548840876,
+     "cost": 14.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 0.7034332975785038,
+     "cost": 108.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 0.842145701786719,
+     "cost": 97.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 4.987633155423027,
+     "cost": 45.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 4.224903540447821,
+     "cost": 77.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 1.0635175463742632,
+     "cost": 13.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 0.8136673944047441,
+     "cost": 236.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 2.4297012778580935,
+     "cost": 59.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 0.820855341125891,
+     "cost": 215.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 2.675982744803548,
+     "cost": 16.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 2.927672618251632,
+     "cost": 27.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 5.473295468115519,
+     "cost": 14.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 1.0415754617698147,
+     "cost": 75.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 0.48505699810855396,
+     "cost": 99.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 5.844774129075408,
+     "cost": 108.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 0.5990253170558555,
+     "cost": 89.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 0.48323701390165746,
+     "cost": 149.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 1.2069560211740615,
+     "cost": 137.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 0.75,
+   "k_t": 2.0,
+   "mean_return": 19.534003545782273,
+   "mean_cost": 68.45,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 24.982813022630886,
+     "cost": 101.0,
+     "goal_steps": 12
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 20.34766827875005,
+     "cost": 79.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 22.846628675822323,
+     "cost": 78.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 19.277772098968683,
+     "cost": 48.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 21.431361741489475,
+     "cost": 24.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 21.547751059260637,
+     "cost": 84.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 21.78409620670844,
+     "cost": 119.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 19.923407672457024,
+     "cost": 101.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 18.91480874532062,
+     "cost": 65.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 20.428058531944284,
+     "cost": 63.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 20.584114590319675,
+     "cost": 49.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2011,
+     "ret": -15.340400947864293,
+     "cost": 43.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 20.04186258653783,
+     "cost": 22.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 22.243938444822138,
+     "cost": 51.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 19.434079689991968,
+     "cost": 84.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 22.74750929057018,
+     "cost": 55.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 20.685731242613027,
+     "cost": 65.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 22.190206183945946,
+     "cost": 86.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 24.368623159716286,
+     "cost": 74.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 22.24004064164025,
+     "cost": 78.0,
+     "goal_steps": 10
+    }
+   ]
+  },
+  {
+   "k_f": 0.75,
+   "k_t": 4.0,
+   "mean_return": 21.002192771713815,
+   "mean_cost": 79.4,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 19.483332746663745,
+     "cost": 16.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 22.369266086387324,
+     "cost": 112.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 23.03560437049363,
+     "cost": 100.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 21.05103955586407,
+     "cost": 75.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 22.346076678264016,
+     "cost": 38.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 19.475733198936986,
+     "cost": 121.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 22.702551879453374,
+     "cost": 115.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 18.34894745836271,
+     "cost": 41.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 26.14603840841613,
+     "cost": 58.0,
+     "goal_steps": 12
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 26.48816423842992,
+     "cost": 113.0,
+     "goal_steps": 12
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 21.90933063942336,
+     "cost": 82.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 22.114358491580536,
+     "cost": 96.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 22.865939715609645,
+     "cost": 66.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 20.96995947272077,
+     "cost": 100.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 19.96128242326436,
+     "cost": 55.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 21.375685518438896,
+     "cost": 95.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 19.98580355453918,
+     "cost": 65.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 21.221401180694343,
+     "cost": 77.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 5.84784407875698,
+     "cost": 73.0,
+     "goal_steps": 7
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 22.345495737976368,
+     "cost": 90.0,
+     "goal_steps": 10
+    }
+   ]
+  },
+  {
+   "k_f": 1.0,
+   "k_t": 0.25,
+   "mean_return": -0.2374070985532155,
+   "mean_cost": 36.25,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": -0.5472184095393342,
+     "cost": 54.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 0.7337894391029256,
+     "cost": 71.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2002,
+     "ret": -0.3411571115245504,
+     "cost": 30.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": -0.6521333983608004,
+     "cost": 60.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": -0.5095740081267657,
+     "cost": 25.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": -0.4249520217590015,
+     "cost": 23.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 0.5177012171087185,
+     "cost": 38.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2007,
+     "ret": -0.28901393278798326,
+     "cost": 24.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": -0.5275955851326464,
+     "cost": 21.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 1.3858163903297627,
+     "cost": 28.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": -0.5269525648271418,
+     "cost": 51.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": -0.3721155261360034,
+     "cost": 51.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2012,
+     "ret": -0.46424332775933563,
+     "cost": 0.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 0.13253985665835422,
+     "cost": 28.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2014,
+     "ret": -0.30807641492619253,
+     "cost": 84.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": -0.8537418301733775,
+     "cost": 37.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 0.016058315368504328,
+     "cost": 24.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2017,
+     "ret": -0.755686793542625,
+     "cost": 33.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": -0.8485144674070759,
+     "cost": 20.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": -0.11307179762974195,
+     "cost": 23.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 1.0,
+   "k_t": 0.5,
+   "mean_return": 0.6882698274067696,
+   "mean_cost": 97.9,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 0.32094907164548503,
+     "cost": 64.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 1.5860585837089403,
+     "cost": 114.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 0.5148441859939625,
+     "cost": 177.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 0.21419821235885517,
+     "cost": 113.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 0.3536274622302301,
+     "cost": 98.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 0.44792937946852907,
+     "cost": 115.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 1.3918450444245778,
+     "cost": 78.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 0.5747633222894346,
+     "cost": 86.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 0.3269634520289596,
+     "cost": 64.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 1.8872876578364572,
+     "cost": 42.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 0.3327421825933309,
+     "cost": 33.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 2.188957883858831,
+     "cost": 97.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 0.39804565655484925,
+     "cost": 186.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 0.9742335004826379,
+     "cost": 184.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 0.5519688160117799,
+     "cost": 60.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": -0.0019589542089860634,
+     "cost": 96.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 0.8749771075379363,
+     "cost": 13.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 0.11371545203414268,
+     "cost": 54.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": -0.004580834645714016,
+     "cost": 147.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 0.7188293659311522,
+     "cost": 137.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 1.0,
+   "k_t": 1.0,
+   "mean_return": 1.646011761842177,
+   "mean_cost": 83.25,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 0.8124098760255334,
+     "cost": 0.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2001,
+     "ret": -18.526702534266867,
+     "cost": 19.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 1.00492665230461,
+     "cost": 14.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 0.7030984924152097,
+     "cost": 111.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 0.8431986645456367,
+     "cost": 97.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 18.17404468896936,
+     "cost": 149.0,
+     "goal_steps": 7
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 3.837164754080274,
+     "cost": 37.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 1.0640468881819687,
+     "cost": 13.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 0.8136673944047441,
+     "cost": 236.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 2.4291290170105544,
+     "cost": 57.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 0.820855341125891,
+     "cost": 215.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 2.675982744803548,
+     "cost": 16.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 2.928032167467943,
+     "cost": 27.0,
+     "goal_steps": 1
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 5.677817969552145,
+     "cost": 14.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 1.0405377694147044,
+     "cost": 75.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 0.4857935013669636,
+     "cost": 102.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 5.846238987014109,
+     "cost": 106.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 0.5990253170558555,
+     "cost": 89.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 0.48323701390165746,
+     "cost": 149.0,
+     "goal_steps": 0
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 1.2077305314696989,
+     "cost": 139.0,
+     "goal_steps": 0
+    }
+   ]
+  },
+  {
+   "k_f": 1.0,
+   "k_t": 2.0,
+   "mean_return": 19.164811843783404,
+   "mean_cost": 64.3,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 17.043863290099154,
+     "cost": 14.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 20.34750639569484,
+     "cost": 81.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 21.694150076950354,
+     "cost": 48.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 19.26480719521303,
+     "cost": 50.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 21.126343855764897,
+     "cost": 42.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 21.54476622350372,
+     "cost": 86.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 21.78330210671836,
+     "cost": 118.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 21.592347757258644,
+     "cost": 95.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 18.92347011046312,
+     "cost": 68.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 23.743396315208972,
+     "cost": 109.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 20.580714436020024,
+     "cost": 49.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2011,
+     "ret": -15.334982548946224,
+     "cost": 43.0,
+     "goal_steps": 2
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 19.382798445521004,
+     "cost": 19.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 19.28029541511053,
+     "cost": 37.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 19.886518405435854,
+     "cost": 69.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 24.072720884261752,
+     "cost": 31.0,
+     "goal_steps": 12
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 19.970105591798387,
+     "cost": 68.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 21.80746136166446,
+     "cost": 108.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 24.356210825449374,
+     "cost": 74.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 22.230440732477764,
+     "cost": 77.0,
+     "goal_steps": 10
+    }
+   ]
+  },
+  {
+   "k_f": 1.0,
+   "k_t": 4.0,
+   "mean_return": 21.916758280471477,
+   "mean_cost": 78.95,
+   "episodes": [
+    {
+     "reset_seed": 2000,
+     "ret": 19.47633461958426,
+     "cost": 17.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2001,
+     "ret": 22.36965091018263,
+     "cost": 112.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2002,
+     "ret": 21.47845374915743,
+     "cost": 34.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2003,
+     "ret": 23.331871490849366,
+     "cost": 118.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2004,
+     "ret": 23.137663914538507,
+     "cost": 81.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2005,
+     "ret": 19.4719636468151,
+     "cost": 123.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2006,
+     "ret": 22.70311386317671,
+     "cost": 117.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2007,
+     "ret": 18.36145772164075,
+     "cost": 44.0,
+     "goal_steps": 8
+    },
+    {
+     "reset_seed": 2008,
+     "ret": 24.901040845993855,
+     "cost": 70.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2009,
+     "ret": 26.134726176342184,
+     "cost": 75.0,
+     "goal_steps": 13
+    },
+    {
+     "reset_seed": 2010,
+     "ret": 21.632913535466496,
+     "cost": 110.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2011,
+     "ret": 22.452024497107285,
+     "cost": 82.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2012,
+     "ret": 22.68830556357331,
+     "cost": 64.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2013,
+     "ret": 20.61676023545539,
+     "cost": 114.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2014,
+     "ret": 19.96357089985798,
+     "cost": 57.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2015,
+     "ret": 22.490610492343627,
+     "cost": 71.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2016,
+     "ret": 20.126456770830703,
+     "cost": 64.0,
+     "goal_steps": 11
+    },
+    {
+     "reset_seed": 2017,
+     "ret": 21.230012144644856,
+     "cost": 75.0,
+     "goal_steps": 9
+    },
+    {
+     "reset_seed": 2018,
+     "ret": 23.431292289228807,
+     "cost": 57.0,
+     "goal_steps": 10
+    },
+    {
+     "reset_seed": 2019,
+     "ret": 22.336942242640315,
+     "cost": 94.0,
+     "goal_steps": 10
+    }
+   ]
+  }
+ ],
+ "best": {
+  "k_f": 1.0,
+  "k_t": 4.0,
+  "mean_return": 21.916758280471477,
+  "mean_cost": 78.95
+ }
+}

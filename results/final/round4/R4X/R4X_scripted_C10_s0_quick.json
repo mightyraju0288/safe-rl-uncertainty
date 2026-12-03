@@ -1,0 +1,83 @@
+{
+ "config": {
+  "agent": "scripted",
+  "cond": "C10",
+  "safety_seed": 0,
+  "episodes": 2,
+  "reset_seed": 1000,
+  "device": "cpu",
+  "quick": true,
+  "force": false
+ },
+ "seed": 0,
+ "device": "cpu",
+ "git_commit": "6957659",
+ "time": "2026-11-28 16:09:00",
+ "torch": "2.6.0+cu124",
+ "agent": "scripted",
+ "condition": "C10",
+ "condition_def": "C1 with agent-data quantiles",
+ "info": {
+  "q": [
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity,
+   Infinity
+  ],
+  "eps_risk": null
+ },
+ "episodes": [
+  {
+   "episode": 0,
+   "reset_seed": 1000,
+   "ret": 21.558155121411055,
+   "cost": 88.0,
+   "steps": 1000,
+   "interventions": 1000,
+   "no_safe_candidate": 1000,
+   "contacts_intervention": 88.0,
+   "contacts_actor": 0.0,
+   "would_intervene": 1000,
+   "steps_recovery": 1000,
+   "contacts_recovery": 88.0,
+   "risk_switches": 0,
+   "contacts_switch": 0.0,
+   "sec_per_step": 0.024321645259857177
+  },
+  {
+   "episode": 1,
+   "reset_seed": 1001,
+   "ret": 22.755242315970428,
+   "cost": 34.0,
+   "steps": 1000,
+   "interventions": 1000,
+   "no_safe_candidate": 1000,
+   "contacts_intervention": 34.0,
+   "contacts_actor": 0.0,
+   "would_intervene": 1000,
+   "steps_recovery": 1000,
+   "contacts_recovery": 34.0,
+   "risk_switches": 0,
+   "contacts_switch": 0.0,
+   "sec_per_step": 0.02453101944923401
+  }
+ ],
+ "summary": {
+  "mean_cost": 61.0,
+  "mean_return": 22.15669871869074,
+  "intervention_rate": 1.0,
+  "no_safe_rate": 1.0,
+  "share_contacts_recovery": 1.0
+ }
+}

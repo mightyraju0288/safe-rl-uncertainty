@@ -1,0 +1,5 @@
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+AdroitHandRelocateDense-v1, AdroitHandHammerDense-v1, AdroitHandDoorDense-v1 environment's reward functions were updated in v1.2.1 without an environment version update. Therefore, use gymnasium-robotics==1.2.0 for v1 reproducibility or use v2 in gymnasium-robotics>=1.4.3. See https://github.com/Farama-Foundation/Gymnasium-Robotics/pull/220 for more details
+[S mb_kappa0_seed0 C0s s0] ep 0: return 0.32 cost 54 interventions 0 would 272 no-safe 259 | 28.8 ms/step
+[S mb_kappa0_seed0 C0s s0] ep 1: return -11.38 cost 0 interventions 0 would 154 no-safe 107 | 31.6 ms/step
+[S mb_kappa0_seed0 C0s s0] cost 27.0 return -5.53 interventions 0.000 -> results\final\round4\regression\after_r4a_code\shield_mb_kappa0_seed0_C0s_s0.json

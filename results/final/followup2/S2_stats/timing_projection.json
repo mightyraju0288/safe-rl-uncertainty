@@ -1,0 +1,19 @@
+{
+ "c1_sec_per_step": 0.03307811975479126,
+ "steps": 100,
+ "projection": {
+  "shielded_episodes": {
+   "P1": 2000,
+   "P2": 1200,
+   "P3": 650
+  },
+  "cem_episodes": 1500,
+  "cem_sec_per_fallback_quick": 0.061,
+  "assumed_fallback_share": 0.55,
+  "cpu_hours": 64.1369279689259,
+  "wall_hours_4_jobs": 16.034231992231476,
+  "wall_hours_3_jobs": 21.37897598964197,
+  "exceeds_10h": true,
+  "decision": "50 episodes (reset seeds 1000-1049) by user instruction, although the projection exceeds 10 h"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "tag": "before_c9l",
+ "git_commit": "909e30b49ec803094acc7c473b78261a7cb59398",
+ "time": "2026-11-29 00:11:12",
+ "python": ".venv\\Scripts\\python.exe",
+ "checks": [
+  {
+   "name": "partA A-1 seed 0",
+   "tol": 1e-06,
+   "rc": 0,
+   "sec": 523.7895314693451,
+   "max_abs_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "passed": true
+  },
+  {
+   "name": "partC plain bound seed 0 (PE_aux)",
+   "tol": 1e-06,
+   "rc": 0,
+   "sec": 123.38709139823914,
+   "max_abs_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "passed": true
+  },
+  {
+   "name": "shield C0s mb_kappa0_seed0 s0 reset 1000-1001",
+   "tol": 0.0,
+   "rc": 0,
+   "sec": 66.97172522544861,
+   "max_abs_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "ref_episodes": [
+    {
+     "reset_seed": 1000,
+     "ret": 0.3185704210242222,
+     "cost": 54.0,
+     "interventions": 0,
+     "no_safe_candidate": 259
+    },
+    {
+     "reset_seed": 1001,
+     "ret": -11.375885160095232,
+     "cost": 0.0,
+     "interventions": 0,
+     "no_safe_candidate": 107
+    }
+   ],
+   "new_episodes": [
+    {
+     "reset_seed": 1000,
+     "ret": 0.3185704210242222,
+     "cost": 54.0,
+     "interventions": 0,
+     "no_safe_candidate": 259
+    },
+    {
+     "reset_seed": 1001,
+     "ret": -11.375885160095232,
+     "cost": 0.0,
+     "interventions": 0,
+     "no_safe_candidate": 107
+    }
+   ],
+   "passed": true
+  },
+  {
+   "name": "shield C1 mb_kappa0_seed0 s0 reset 1000-1001",
+   "tol": 0.0,
+   "rc": 0,
+   "sec": 68.43920731544495,
+   "max_abs_diff": 0.0,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "ref_episodes": [
+    {
+     "reset_seed": 1000,
+     "ret": -6.970258220390993,
+     "cost": 14.0,
+     "interventions": 458,
+     "no_safe_candidate": 458
+    },
+    {
+     "reset_seed": 1001,
+     "ret": -0.8220959233354315,
+     "cost": 0.0,
+     "interventions": 945,
+     "no_safe_candidate": 591
+    }
+   ],
+   "new_episodes": [
+    {
+     "reset_seed": 1000,
+     "ret": -6.970258220390993,
+     "cost": 14.0,
+     "interventions": 458,
+     "no_safe_candidate": 458
+    },
+    {
+     "reset_seed": 1001,
+     "ret": -0.8220959233354315,
+     "cost": 0.0,
+     "interventions": 945,
+     "no_safe_candidate": 591
+    }
+   ],
+   "passed": true
+  }
+ ],
+ "passed": true
+}

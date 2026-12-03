@@ -1,0 +1,4 @@
+cpu | D | 1000 steps | 44s)
+cpu | PE --aux_dist | 1000 steps | 220s)
+cuda | D | 1000 steps | 18s)
+cuda | PE --aux_dist | 1000 steps | 24s)

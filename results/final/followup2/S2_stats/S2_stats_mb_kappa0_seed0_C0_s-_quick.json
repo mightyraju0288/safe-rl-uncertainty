@@ -1,0 +1,71 @@
+{
+ "config": {
+  "agent": "checkpoints/mb_kappa0_seed0.pt",
+  "cond": "C0",
+  "safety_seed": 0,
+  "safety_dyn": "D_aux",
+  "episodes": 2,
+  "reset_seed": 1000,
+  "H": 15,
+  "delta": 0.1,
+  "stride": 20,
+  "device": "cpu",
+  "timing": false,
+  "timing_cem": false,
+  "exp_id": "S2_stats",
+  "action_jitter": 0.0,
+  "jitter_seed": 0,
+  "fallback": "random",
+  "cem_iters": 3,
+  "out_path": null,
+  "quick": true,
+  "force": false
+ },
+ "seed": 0,
+ "device": "cpu",
+ "git_commit": "09e9259",
+ "time": "2026-11-21 23:19:01",
+ "torch": "2.6.0+cu124",
+ "agent": "mb_kappa0_seed0",
+ "condition": "C0",
+ "condition_def": "None",
+ "episodes": [
+  {
+   "episode": 0,
+   "reset_seed": 1000,
+   "ret": 0.5219329569342772,
+   "cost": 54.0,
+   "steps": 1000,
+   "interventions": 0,
+   "no_safe_candidate": 0,
+   "contacts_intervention": 0.0,
+   "contacts_actor": 54.0,
+   "sec_per_step": 0.0010663573741912843
+  },
+  {
+   "episode": 1,
+   "reset_seed": 1001,
+   "ret": -11.113839727576655,
+   "cost": 0.0,
+   "steps": 1000,
+   "interventions": 0,
+   "no_safe_candidate": 0,
+   "contacts_intervention": 0.0,
+   "contacts_actor": 0.0,
+   "sec_per_step": 0.0010285840034484864
+  }
+ ],
+ "summary": {
+  "mean_cost": 27.0,
+  "std_cost": 27.0,
+  "mean_return": -5.295953385321189,
+  "std_return": 5.817886342255466,
+  "intervention_rate": 0.0,
+  "no_safe_rate": 0.0,
+  "contact_rate_intervention": 0.0,
+  "contact_rate_actor": 0.027,
+  "contacts_intervention": 0.0,
+  "contacts_actor": 54.0,
+  "sec_per_step": 0.0010474706888198852
+ }
+}

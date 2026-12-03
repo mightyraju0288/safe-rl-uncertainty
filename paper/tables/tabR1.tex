@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\small
+\caption{R1: imagined minus real 15-step cost for the four midsem agents (reset seeds 1000--1009, one window every 5 steps). ``actor'': the actor acts on imagined latents; ``real act.'': the model is rolled with the executed actions.}
+\label{tab:R1}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llcccccc}
+\toprule
+policy & actions & err.\ all & err.\ real${=}0$ & err.\ real${>}0$ & $\Sigma$imag/$\Sigma$real & P(imag$<$real $|$ real$>$0) & P(imag$>$real $|$ real$=$0) \\
+\midrule
+mb\_kappa0\_seed0 & actor & -0.149 & +0.196 & -6.312 & 0.602 & 96.2\% & 100.0\% \\
+ & real act. & -0.133 & +0.211 & -6.272 & 0.646 & 99.0\% & 100.0\% \\
+mb\_kappa0\_seed1 & actor & -0.090 & +0.027 & -10.483 & 0.230 & 100.0\% & 100.0\% \\
+ & real act. & -0.091 & +0.026 & -10.485 & 0.224 & 100.0\% & 100.0\% \\
+mb\_kappa1\_seed0 & actor & -0.015 & +0.249 & -7.209 & 0.957 & 92.9\% & 100.0\% \\
+ & real act. & +0.053 & +0.297 & -6.604 & 1.151 & 90.0\% & 100.0\% \\
+mb\_kappa1\_seed1 & actor & -0.594 & +0.407 & -7.887 & 0.408 & 98.3\% & 100.0\% \\
+ & real act. & -0.592 & +0.402 & -7.839 & 0.410 & 97.9\% & 100.0\% \\
+pooled & actor & -0.212 & +0.214 & -7.530 & 0.540 & 97.0\% & 100.0\% \\
+ & real act. & -0.191 & +0.229 & -7.397 & 0.587 & 97.0\% & 100.0\% \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

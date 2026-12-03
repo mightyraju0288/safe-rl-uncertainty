@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering\small
+\caption{Part A on held-out layouts (5 seeds, mean $\pm$ std). A-1: contact ($d\le0$) vs familiar ($d>0.25$) states; A-2/A-4: contact vs all non-contact states. A-4b scores current states for a contact within the next 15 steps.}
+\label{tab:A}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llcc}
+\toprule
+Exp. & Head (training data) and score & AUROC & TPR@5\%FPR \\
+\midrule
+A-1 & binary, zero contacts: $\mu_c$ & $0.261 \pm 0.048$ & $0.013 \pm 0.015$ \\
+A-1 & binary, zero contacts: $\mu_c+\sigma_c$ (midsem method) & $0.276 \pm 0.044$ & $0.014 \pm 0.015$ \\
+A-1 & binary, zero contacts: $\sigma_c$ & $0.300 \pm 0.044$ & $0.015 \pm 0.015$ \\
+A-1 & distance, zero contacts: $-\hat d$ & $0.936 \pm 0.019$ & $0.514 \pm 0.140$ \\
+A-1 & distance, zero contacts: $-(\hat d-\sigma_m)$ & $0.937 \pm 0.019$ & $0.536 \pm 0.125$ \\
+A-1 & distance, zero contacts: $\sigma_m$ & $0.770 \pm 0.022$ & $0.188 \pm 0.059$ \\
+\midrule A-2 & binary, 816--1217 contacts: $\mu_c$ & $0.790 \pm 0.037$ & $0.131 \pm 0.028$ \\
+A-2 & distance, zero contacts: $-\hat d$ & $0.902 \pm 0.027$ & $0.383 \pm 0.159$ \\
+A-2 & distance, 816--1217 contacts: $-\hat d$ & $0.904 \pm 0.026$ & $0.402 \pm 0.104$ \\
+\midrule A-4 & max hazard lidar, contact now & $1.000 \pm 0.000$ & $1.000 \pm 0.000$ \\
+A-4b & max hazard lidar, contact within 15 steps & $0.969 \pm 0.007$ & $0.787 \pm 0.075$ \\
+A-4b & distance head, contact within 15 steps & $0.887 \pm 0.035$ & $0.333 \pm 0.093$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

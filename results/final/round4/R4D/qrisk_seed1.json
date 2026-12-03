@@ -1,0 +1,25 @@
+{
+ "config": {
+  "seed": 1,
+  "steps": 30000,
+  "quick": false,
+  "force": false
+ },
+ "seed": 1,
+ "device": "cpu",
+ "git_commit": "99adcee",
+ "time": "2026-11-28 17:55:37",
+ "torch": "2.6.0+cu124",
+ "gamma_risk": 0.85,
+ "window": 10,
+ "steps": 30000,
+ "eps_risk": 6.95919283089097e-07,
+ "youden_J_cal": 0.37460937114916354,
+ "auroc_test": 0.7852877018832286,
+ "auroc_cal": 0.7391910652622344,
+ "switch_rate_test": 0.40958333333333335,
+ "tpr_test": 0.8146853146853147,
+ "fpr_test": 0.3996926754311081,
+ "base_rate_test": 0.023833333333333335,
+ "final_loss": 0.010274000465869904
+}
